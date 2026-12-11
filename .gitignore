@@ -1,0 +1,12 @@
+# مفتاح التوقيع المحلي — لا يُرفع أبداً
+*.jks
+*.keystore
+keystore.properties
+# مخرجات البناء
+dist/
+*.apk
+!assets/*.apk
+.DS_Store
+
+__pycache__/
+*.pyc

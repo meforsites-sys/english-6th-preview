@@ -1,0 +1,50 @@
+name: Build APK
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Build signed APK
+        run: python3 tools/build_apk.py
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: english6th-preview-apk
+          path: dist/*.apk
+          retention-days: 30
+
+      - name: Publish GitHub Release (on tag)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: إنجليزي السادس الإعدادي — ${{ github.ref_name }}
+          body: |
+            # إنجليزي السادس الإعدادي — معاينة المنهج الجديد 2027
+
+            حزمة أندرويد جاهزة للتحميل والتثبيت، مبنية من ملف `english_6th_preview.html` في هذا الإصدار.
+
+            - الوحدات الثماني بمفرداتها (171 كلمة) وقواعدها (23 موضوعاً) وتمارينها (44 تمريناً، منها وزاريات)
+            - الأدب كاملاً: كبرياء وهوى — Jane Austen / كما تشاء — Shakespeare
+            - يعمل دون إنترنت بالكامل، ولا يطلب أي صلاحية
+
+            📲 التثبيت: فعّل «التثبيت من مصادر غير معروفة» ثم افتح ملف APK.
+          files: dist/*.apk
+          fail_on_unmatched_files: true

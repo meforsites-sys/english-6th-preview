@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>إنجليزي السادس الإعدادي — المنهج الجديد 2027</title>
+<meta name="description" content="رفيقك الذكي للغة الإنجليزية — وحدات منهج 2027 الثماني بمفرداتها وقواعدها وتمارينها ووزارياتها وقسم الأدب كاملاً.">
+<style>
+@font-face{font-family:'Amiri';src:url('assets/fonts/Amiri-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Amiri';src:url('assets/fonts/Amiri-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Lato';src:url('assets/fonts/Lato-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Lato';src:url('assets/fonts/Lato-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+:root{
+  --bg:#eef2f7;--card:#ffffff;--card2:#f7f9fc;--ink:#142033;--muted:#66788f;--line:#e3eaf3;
+  --blue:#1663e0;--blue2:#1a73e8;--violet:#6d28d9;--chip:#eef3fb;--yellow:#fff6d9;--yellow-b:#f5b301;
+  --ok:#12805c;--okbg:#e6f6f0;--shadow:0 6px 22px rgba(20,40,80,.07);--radius:18px;
+}
+html.night{
+  --bg:#0d1526;--card:#182238;--card2:#131d33;--ink:#e8eef8;--muted:#93a5bf;--line:#26334d;
+  --chip:#1e2c47;--yellow:#2e2a17;--okbg:#123528;--shadow:0 6px 22px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{font-size:16px}
+html.big{font-size:19.5px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Amiri','Lato',serif;padding-bottom:5.4rem}
+.en,.ltr{font-family:'Lato','Amiri',sans-serif}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{margin:0}
+.topbar{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:.55rem;padding:.55rem .8rem}
+.badge6{background:linear-gradient(135deg,#5b3df0,#7c3aed);color:#fff;font-family:'Lato',sans-serif;font-weight:700;border-radius:.9rem;padding:.55rem .7rem;font-size:1.05rem;line-height:1;box-shadow:0 4px 14px rgba(109,40,217,.35)}
+.top-title{min-width:0;flex:1}
+.top-title .t{font-weight:700;font-size:1.08rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-title .s{color:var(--muted);font-size:.82rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbtn{border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:.8rem;padding:.45rem .6rem;font-size:.9rem;font-weight:700;display:flex;align-items:center;gap:.25rem}
+.hbtn.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.wrap{max-width:760px;margin:0 auto;padding:.9rem .8rem 1.2rem}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#1e40af 0%,#2563eb 45%,#6d28d9 100%);color:#fff;border-radius:1.6rem;padding:1.5rem 1.2rem 1.3rem;text-align:center;box-shadow:0 14px 34px rgba(37,60,190,.35)}
+.hero::before{content:'';position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.10);top:-190px;inset-inline-start:-90px}
+.hero::after{content:'';position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.07);bottom:-130px;inset-inline-end:-60px}
+.hero .pill{position:relative;z-index:1;display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.28rem .9rem;font-family:'Lato',sans-serif;font-size:.82rem;font-weight:700}
+.hero h1{position:relative;z-index:1;font-size:1.85rem;font-weight:700;margin:.8rem 0 .5rem;line-height:1.35}
+.hero p{position:relative;z-index:1;margin:0;font-size:1.02rem;line-height:1.7;color:#dbeafe}
+.stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.1rem}
+.stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22);border-radius:1rem;padding:.7rem .3rem}
+.stat b{font-family:'Lato',sans-serif;font-size:1.45rem;display:block;line-height:1.1}
+.stat span{font-size:.85rem;color:#dbeafe}
+.progress{height:.65rem;background:var(--line);border-radius:999px;overflow:hidden;margin-top:1rem}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,#2563eb,#7c3aed);border-radius:999px;transition:width .4s}
+.prog-row{display:flex;justify-content:space-between;color:var(--muted);font-size:.88rem;margin-top:.35rem}
+.section-h{display:flex;align-items:center;justify-content:space-between;margin:1.25rem .1rem .7rem}
+.section-h h2{font-size:1.22rem;font-weight:700}
+.linkish{background:none;border:none;color:var(--blue);font-weight:700;font-size:.95rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;display:flex;align-items:center;gap:.7rem;text-align:start;width:100%;color:var(--ink)}
+.qcard .ic{font-size:1.7rem;background:var(--chip);border-radius:.9rem;padding:.45rem .55rem;line-height:1}
+.qcard b{font-size:1.02rem;display:block;line-height:1.4}
+.qcard span{color:var(--muted);font-size:.85rem}
+.ucard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;width:100%;color:var(--ink);text-align:start}
+.ucard .top{display:flex;justify-content:space-between;align-items:flex-start}
+.ucard .emo{font-size:1.9rem}
+.ubadge{background:var(--chip);color:var(--blue);font-family:'Lato',sans-serif;font-weight:700;border-radius:.6rem;padding:.15rem .5rem;font-size:.85rem}
+.ucard h3{font-size:1.12rem;margin:.45rem 0 .1rem}
+.ucard .en-name{font-family:'Lato',sans-serif;color:var(--muted);font-size:.92rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem}
+.chip{background:var(--card2);border:1px solid var(--line);color:var(--ink);border-radius:.55rem;padding:.18rem .5rem;font-size:.82rem;font-weight:700}
+.chip.cat{color:var(--blue);background:var(--chip);border-color:transparent;font-family:'Lato',sans-serif}
+.pills{display:flex;gap:.5rem;overflow-x:auto;padding:.2rem .1rem .7rem;scrollbar-width:none}
+.pills::-webkit-scrollbar{display:none}
+.pill-u{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.5rem 1rem;font-weight:700;font-size:.95rem;box-shadow:var(--shadow)}
+.pill-u.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.unitcard{background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--blue);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.05rem;margin-bottom:.9rem}
+.unitcard .ub{display:inline-block;background:var(--chip);color:var(--blue);border-radius:.6rem;padding:.15rem .6rem;font-weight:700;font-size:.88rem}
+.unitcard h2{font-size:1.45rem;margin:.5rem 0 .15rem}
+.unitcard .en-name{font-family:'Lato',sans-serif;color:var(--muted);font-size:1rem}
+.unitcard p{color:var(--muted);line-height:1.8;margin:.55rem 0 0}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:.4rem;margin-bottom:1rem}
+.tab{border:none;background:transparent;color:var(--ink);border-radius:.85rem;padding:.65rem .2rem;font-weight:700;font-size:.95rem;display:flex;flex-direction:column;align-items:center;gap:.2rem}
+.tab .ti{font-size:1.25rem;line-height:1}
+.tab.on{background:var(--blue);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;margin-bottom:.8rem}
+.card-h{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.7rem}
+.card-h h3{font-size:1.15rem}
+.card-h .sub{color:var(--muted);font-size:.88rem}
+.vrow{display:flex;align-items:center;gap:.7rem;width:100%;text-align:start;background:var(--card2);border:1px solid var(--line);border-radius:.9rem;padding:.7rem .85rem;margin-bottom:.55rem;color:var(--ink)}
+.vrow .w{font-family:'Lato',sans-serif;font-weight:700;font-size:1.08rem;color:var(--blue)}
+.vrow .m{color:var(--muted);font-size:.92rem}
+.vrow .grow{flex:1;min-width:0}
+.vrow.known{border-color:#7fd1ae;background:var(--okbg)}
+.vrow .tick{color:var(--ok);font-weight:700;display:none}
+.vrow.known .tick{display:inline}
+.acc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:.7rem;overflow:hidden}
+.acc-h{width:100%;background:none;border:none;color:var(--ink);display:flex;align-items:center;gap:.6rem;padding:.95rem 1rem;text-align:start}
+.acc-h .car{color:var(--muted);transition:transform .25s;font-size:.85rem}
+.acc.open .acc-h .car{transform:rotate(180deg)}
+.acc-h .tt{flex:1;min-width:0}
+.acc-h .ar-t{font-weight:700;font-size:1.05rem;line-height:1.45;display:block}
+.acc-h .en-t{font-family:'Lato',sans-serif;color:var(--muted);font-size:.9rem;line-height:1.4;display:block;text-align:end}
+.acc-b{display:none;padding:0 1rem 1rem}
+.acc.open .acc-b{display:block}
+.introbox{background:#eef4ff;border-inline-start:5px solid var(--blue);border-radius:.7rem;padding:.85rem 1rem;line-height:1.9;margin-bottom:.8rem}
+html.night .introbox{background:#16263f}
+.formulabox{border:1.6px dashed #7aa5e8;border-radius:.8rem;padding:.85rem 1rem;background:var(--card2);margin-bottom:.8rem}
+.formulabox h4{margin:0 0 .5rem;color:var(--blue);font-size:.98rem}
+.formulabox ul{margin:0;padding-inline-start:1.1rem;line-height:1.9}
+.formulabox li{font-family:'Lato','Amiri',sans-serif}
+.notebox{background:var(--yellow);border-inline-start:5px solid var(--yellow-b);border-radius:.7rem;padding:.8rem 1rem;line-height:1.85;margin-bottom:.8rem}
+.examples-h{color:var(--muted);font-weight:700;margin:.4rem 0 .55rem}
+.excard2{border:1px solid var(--line);border-radius:.8rem;padding:.75rem .9rem;margin-bottom:.55rem;background:var(--card2)}
+.excard2 .en{font-family:'Lato',sans-serif;font-weight:700;line-height:1.55}
+.excard2 .ar{color:var(--muted);text-align:end;margin-top:.25rem;line-height:1.7}
+.ex-meta{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center;margin-bottom:.65rem}
+.badge{background:var(--chip);color:var(--blue);border-radius:.55rem;padding:.15rem .55rem;font-weight:700;font-size:.82rem;font-family:'Lato',sans-serif}
+.badge.ab{background:#e8f0fe}
+.badge.min{background:#fff3cd;color:#8a6100}
+.badge.topic{background:transparent;color:var(--muted);font-family:'Lato',sans-serif}
+.exq{font-family:'Lato',sans-serif;font-weight:700;font-size:1.05rem;line-height:1.6}
+.exhint{color:var(--muted);text-align:end;margin-top:.4rem;line-height:1.7}
+.btn{border:1.6px solid var(--blue);color:var(--blue);background:var(--card);border-radius:.75rem;padding:.5rem 1rem;font-weight:700;font-size:.95rem}
+.btn.solid{background:var(--blue);color:#fff}
+.btnrow{display:flex;justify-content:flex-start;margin-top:.7rem}
+.answerbox{display:none;margin-top:.7rem}
+.showans .answerbox{display:block}
+.answerbox .a{background:var(--okbg);border-radius:.7rem;padding:.7rem .9rem;line-height:1.8}
+.answerbox .a b{font-family:'Lato',sans-serif}
+.answerbox .x{color:var(--muted);margin-top:.35rem;line-height:1.8}
+.donebtn{margin-inline-start:auto;border:1px solid var(--line);background:var(--card2);color:var(--muted);border-radius:.6rem;padding:.25rem .7rem;font-weight:700;font-size:.85rem}
+.donebtn.on{background:var(--okbg);color:var(--ok);border-color:#7fd1ae}
+.selftestbar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.8rem}
+.selftestbar .cnt{font-weight:700}
+.stbtn{background:linear-gradient(135deg,#7c3aed,#9333ea);color:#fff;border:none;border-radius:999px;padding:.55rem 1rem;font-weight:700;box-shadow:0 6px 18px rgba(124,58,237,.35)}
+.stbtn.off{background:var(--card);color:var(--muted);border:1px solid var(--line);box-shadow:none}
+.choices{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.choice{border:1.5px solid var(--line);background:var(--card2);color:var(--ink);border-radius:.6rem;padding:.35rem .8rem;font-family:'Lato',sans-serif;font-weight:700}
+.choice.picked-ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.choice.picked-bad{border-color:#e5534b;background:#fdecec;color:#b3261e}
+.works{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:1rem}
+.work{border:1.6px solid var(--line);background:var(--card);color:var(--ink);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;text-align:center;font-weight:700;width:100%}
+.work.on{border-color:var(--violet);background:linear-gradient(180deg,#f5f0ff,#ffffff)}
+html.night .work.on{background:#241a3d}
+.work .wn{font-size:1.05rem}
+.work .ws{font-family:'Lato',sans-serif;color:var(--muted);font-size:.85rem;font-weight:400}
+.authorbox{border:1px solid var(--line);border-radius:.9rem;padding:1rem;line-height:1.95;background:var(--card2);margin-bottom:.7rem}
+.authorbox.ar-t2{text-align:start}
+.char-name{font-family:'Lato',sans-serif;color:var(--blue);font-weight:700}
+.searchbar{display:flex;gap:.5rem;margin-bottom:.8rem}
+.searchbar input{flex:1;border:1.6px solid var(--line);border-radius:.9rem;padding:.7rem .9rem;font-family:inherit;font-size:1rem;background:var(--card);color:var(--ink)}
+.fchips{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:1rem}
+.fchip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.4rem .9rem;font-weight:700}
+.fchip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.result{width:100%;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:.9rem;box-shadow:var(--shadow);padding:.8rem 1rem;margin-bottom:.55rem;color:var(--ink)}
+.result .rt{font-weight:700}
+.result .rs{color:var(--muted);font-size:.88rem;line-height:1.6}
+.empty{text-align:center;color:var(--muted);padding:2rem 1rem;line-height:1.9}
+.quiz-q{font-family:'Lato',sans-serif;font-weight:700;font-size:1.05rem;line-height:1.6;margin-bottom:.6rem}
+.qopt{display:block;width:100%;text-align:start;border:1.5px solid var(--line);background:var(--card2);color:var(--ink);border-radius:.75rem;padding:.6rem .9rem;margin-bottom:.45rem;font-family:'Lato',sans-serif;font-weight:700}
+.qopt.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.qopt.bad{border-color:#e5534b;background:#fdecec;color:#b3261e}
+.qopt:disabled{cursor:default;opacity:.95}
+.scorebox{text-align:center;padding:1rem}
+.scorebox .big{font-family:'Lato',sans-serif;font-size:2rem;font-weight:700;color:var(--blue)}
+.bottomnav{position:fixed;bottom:0;inset-inline:0;z-index:50;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:.35rem .3rem calc(.35rem + env(safe-area-inset-bottom))}
+.navbtn{border:none;background:transparent;color:var(--muted);font-weight:700;font-size:.82rem;display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.45rem .1rem;border-radius:.8rem}
+.navbtn .ni{font-size:1.3rem;line-height:1.1}
+.navbtn.on{background:#e8f0fe;color:var(--blue)}
+html.night .navbtn.on{background:#1d3357}
+.speak{border:1px solid var(--line);background:var(--card2);border-radius:.6rem;padding:.2rem .55rem;color:var(--blue);font-size:.9rem}
+@media (max-width:420px){.hero h1{font-size:1.55rem}.top-title .t{font-size:.98rem}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="badge6">6th</div>
+  <div class="top-title">
+    <div class="t">إنجليزي السادس الإعدادي</div>
+    <div class="s" id="topSub">المنهج الجديد 2027 · 8 وحدات</div>
+  </div>
+  <button class="hbtn" id="btnSearchTop" type="button">🔍 بحث</button>
+  <button class="hbtn" id="btnBig" type="button">A+ كبير</button>
+  <button class="hbtn" id="btnNight" type="button" aria-label="الوضع الليلي">🌙</button>
+</header>
+<main class="wrap" id="app"></main>
+<nav class="bottomnav" id="bottomNav"></nav>
+<script>
+/* ============ بيانات المنهج — الوحدات 1-8 (منهج 2027) ============ */
+const V=(w,m,cat)=>({w:w,m:m,cat:cat});
+const U1_VOCAB=[
+  V('bleeding','نزيف / يتدمّى','Injuries'),V('shoulder','كتف','Joints'),V('knee','ركبة','Joints'),
+  V('elbow','مرفق','Joints'),V('ankle','كاحل','Joints'),V('wrist','معصم / رُسغ','Joints'),
+  V('broken','مكسور','Injuries'),V('fracture','كسر / كَسْر العظم','Injuries'),V('hurt','يؤذي / يؤلم','Injuries'),
+  V('sore','ملتهب / مؤلم','Injuries'),V('pain','ألم','Injuries'),V('sneeze','يعطس','Symptoms'),
+  V('dizzy','دوار / يشعر بالدوار','Symptoms'),V('swallow','يبلع','Symptoms'),V('faint','يُغمى عليه','Symptoms'),
+  V('cough','يسعل','Symptoms'),V('breathe','يتنفّس','Symptoms'),V('fever','حرارة / حمّى','Symptoms'),
+  V('headache','صداع','Symptoms'),V('toothache','ألم أسنان','Symptoms'),V('pills','حبوب دواء','Treatment'),
+  V('plaster','جبس / لصقة طبية','Treatment'),V('medicine','دواء / طب','Treatment'),V('cream','مرهم / كريم','Treatment'),
+  V('bandage','ضماد','Treatment'),V('treatment','علاج / معالجة','Treatment'),V('stomach','معدة','Body'),
+  V('skin','جلد','Body'),V('heart','قلب','Body'),V('bones','عظام','Body')
+];
+const U2_VOCAB=[
+  V('evidence','دليل / برهان','Crime'),V('suspect','مشتبه به / يشتبه','Crime'),V('arrest','اعتقال / يعتقل','Crime'),
+  V('crime','جريمة','Crime'),V('criminal','مجرم','Crime'),V('witness','شاهد','Court'),
+  V('court','محكمة','Court'),V('judge','قاضٍ','Court'),V('jury','هيئة المحلّفين','Court'),
+  V('police','شرطة','Police'),V('thief','لصّ','Crime'),V('steal','يسرق','Crime'),
+  V('robbery','سرقة بالإكراه','Crime'),V('guilty','مذنب','Court'),V('innocent','بريء','Court'),
+  V('prison','سجن','Punishment'),V('punishment','عقوبة','Punishment'),V('fine','غرامة','Punishment'),
+  V('law','قانون','Law'),V('rule','قاعدة / قانون','Law'),V('obey','يطيع','Law'),
+  V('break the law','يخالف القانون','Law'),V('weapon','سلاح','Crime'),V('victim','ضحية','Crime'),
+  V('escape','يهرب','Crime'),V('release','يُطلق سراحه','Court'),V('knife','سكّين','Crime')
+];
+const U3_VOCAB=[
+  V('career','مهنة / مسيرة وظيفية','Jobs'),V('qualify','يتأهّل / يتخرّج','Jobs'),V('opportunity','فرصة','Jobs'),
+  V('job','وظيفة / عمل','Jobs'),V('employer','صاحب عمل','Jobs'),V('employee','موظّف','Jobs'),
+  V('salary','راتب','Jobs'),V('apply','يتقدّم (لعمل)','Jobs'),V('interview','مقابلة عمل','Jobs'),
+  V('experience','خبرة','Skills'),V('skill','مهارة','Skills'),V('training','تدريب','Skills'),
+  V('university','جامعة','Study'),V('degree','شهادة جامعية','Study'),V('choose','يختار','Choices'),
+  V('future','مستقبل','Choices'),V('success','نجاح','Choices'),V('pressure','ضغط','Work'),
+  V('part-time','بدوام جزئي','Work'),V('full-time','بدوام كامل','Work')
+];
+const U4_VOCAB=[
+  V('design','تصميم / يصمّم','Business'),V('expand','يتوسّع / يتمدّد','Business'),V('profit','ربح','Business'),
+  V('business','عمل تجاري','Business'),V('company','شركة','Business'),V('customer','زبون','Business'),
+  V('product','منتج','Business'),V('market','سوق','Business'),V('price','سعر','Business'),
+  V('sell','يبيع','Trade'),V('buy','يشتري','Trade'),V('money','مال','Trade'),
+  V('cost','تكلفة','Trade'),V('office','مكتب','Work'),V('meeting','اجتماع','Work'),
+  V('plan','خطة','Work'),V('project','مشروع','Work'),V('team','فريق','Work'),
+  V('advertise','يُعلِن','Business'),V('famous','مشهور','Business')
+];
+const U5_VOCAB=[
+  V('sightseeing','مشاهدة المعالم السياحية','Travel'),V('atmosphere','أجواء / مناخ','Travel'),V('reservation','حجز (فندق / طيران)','Travel'),
+  V('hotel','فندق','Travel'),V('ticket','تذكرة','Travel'),V('journey','رحلة','Travel'),
+  V('abroad','في الخارج','Travel'),V('passport','جواز سفر','Travel'),V('luggage','أمتعة','Travel'),
+  V('guide','مرشد سياحي','Travel'),V('museum','متحف','Places'),V('beach','شاطئ','Places'),
+  V('mountain','جبل','Places'),V('souvenir','تذكار','Travel'),V('holiday','إجازة','Travel'),
+  V('travel','يسافر','Travel'),V('visit','يزور','Travel'),V('tourist','سائح','Travel'),V('famous','مشهور','Places')
+];
+const U6_VOCAB=[
+  V('loan','قرض / دَين','Money'),V('account','حساب مصرفي','Bank'),V('currency','عملة','Money'),
+  V('bank','مصرف','Bank'),V('money','مال','Money'),V('save','يدّخر','Money'),
+  V('borrow','يقترض','Money'),V('lend','يُقرض','Money'),V('interest','فائدة','Bank'),
+  V('credit','ائتمان / قرض','Bank'),V('debit','مبلغ مدين','Bank'),V('card','بطاقة','Bank'),
+  V('cheque','صكّ','Payment'),V('cash','نقد','Payment'),V('payment','دفعة','Payment'),
+  V('wealth','ثروة','Money'),V('rich','غنيّ','People'),V('poor','فقير','People')
+];
+const U7_VOCAB=[
+  V('scholarship','منحة دراسية','Study'),V('graduation','تخرّج','Study'),V('lecture','محاضرة','Study'),
+  V('university','جامعة','Study'),V('student','طالب','People'),V('teacher','معلّم','People'),
+  V('exam','امتحان','Study'),V('subject','مادّة دراسية','Study'),V('knowledge','معرفة','Study'),
+  V('learn','يتعلّم','Study'),V('study','يدرس','Study'),V('library','مكتبة','Places'),
+  V('book','كتاب','Study'),V('course','دورة','Study'),V('degree','شهادة','Study'),
+  V('future','مستقبل','Life'),V('success','نجاح','Life'),V('hard-working','مجتهد','People'),
+  V('clever','ذكيّ','People'),V('school','مدرسة','Places')
+];
+const U8_VOCAB=[
+  V('renewable','متجدّد (طاقة)','Energy'),V('resource','مورد / مصدر','Nature'),V('pollution','تلوّث','Environment'),
+  V('environment','بيئة','Environment'),V('nature','طبيعة','Nature'),V('energy','طاقة','Energy'),
+  V('solar','شمسيّ','Energy'),V('water','ماء','Nature'),V('forest','غابة','Nature'),
+  V('animal','حيوان','Nature'),V('plant','نبات','Nature'),V('clean','نظيف','Environment'),
+  V('dirty','متّسخ','Environment'),V('protect','يحمي','Environment'),V('climate','مناخ','Environment'),
+  V('earth','الأرض','Nature'),V('save','يحفظ / ينقذ','Environment')
+];
+/* ============ التمارين (كتاب النشاط AB + الوزاريات) ============ */
+const EXERCISES=[
+{id:'u1e1',unit:1,topic:'Past Simple & Cont',source:'AB 7/B',q:'While Ali (have) a shower, somebody (knock) at the door.',hint:'ضع فعلاً واحداً بالماضي المستمر وآخر بالماضي البسيط.',answer:'was having / knocked',explain:'الفعل الطويل المستمر: was having — الحدث القصير المقاطع: knocked.'},
+{id:'u1e2',unit:1,topic:'Past Simple & Cont',source:'AB 7/B',q:'Luckily, Reema (not drive) very fast when the child (run) into the road.',hint:'صحّح الفعلين (ماضٍ بسيط ومستمر).',answer:"wasn't driving / ran",explain:"القيادة مستمرة في الماضي: wasn't driving — الركض حدث قصير: ran."},
+{id:'u1e3',unit:1,topic:'Adjectives -ed/-ing',source:'وزاري',ministerial:true,q:"Why is Zaid always interrupting me? He's so (annoyed / annoying)!",hint:'اختر الصفة الصحيحة.',answer:'annoying',choices:['annoyed','annoying'],correct:1},
+{id:'u1e4',unit:1,topic:'Past Simple & Cont',source:'AB 7/B',q:'While I (read) a book, the phone (ring).',hint:'ضع فعلاً واحداً بالماضي المستمر وآخر بالماضي البسيط.',answer:'was reading / rang'},
+{id:'u1e5',unit:1,topic:'Past Simple & Cont',source:'AB 7/B',q:'She (cook) dinner when the guests (arrive).',hint:'الحدث الطويل بالماضي المستمر والقصير بالماضي البسيط.',answer:'was cooking / arrived'},
+{id:'u1e6',unit:1,topic:'Quantity',source:'AB',q:'How (much / many) time do you spend on your homework?',hint:'لاحظ أن كلمة time هنا غير معدودة.',answer:'much',choices:['much','many'],correct:0},
+{id:'u1e7',unit:1,topic:'Past Simple',source:'AB',q:'I (not / see) her yesterday.',hint:'نفي الماضي البسيط يكون بـ did not + الفعل المجرد.',answer:"did not see (didn't see)"},
+{id:'u1e8',unit:1,topic:'Adjectives -ed/-ing',source:'وزاري',ministerial:true,q:'He is (interest / interested) in science.',hint:'الصفة المنتهية بـ -ed تصف شعور الشخص نفسه.',answer:'interested',choices:['interest','interested'],correct:1},
+{id:'u2e1',unit:2,topic:"Must / Mustn't",source:'AB',q:"You (must / mustn't) stop when the red light is on.",hint:'التوقف عند الإشارة إلزام وقانون.',answer:'must',choices:['must',"mustn't"],correct:0},
+{id:'u2e2',unit:2,topic:"Needn't",source:'AB',q:"You (needn't / mustn't) bring a coat; it's very hot today.",hint:'لا حاجة هنا، وليس منعاً.',answer:"needn't",choices:["needn't","mustn't"],correct:0},
+{id:'u2e3',unit:2,topic:'Should',source:'AB',q:"You (should / shouldn't) tell the truth.",hint:'النصيحة المناسبة هي should.',answer:'should',choices:['should',"shouldn't"],correct:0},
+{id:'u2e4',unit:2,topic:'Have to',source:'AB',q:'I (have to / has to) study hard; I have a test tomorrow.',hint:'مع I نستخدم have to.',answer:'have to',choices:['have to','has to'],correct:0},
+{id:'u2e5',unit:2,topic:'Present Perfect',source:'AB',q:'I have just (finish) my homework.',hint:'المضارع التام: have + التصريف الثالث.',answer:'finished'},
+{id:'u2e6',unit:2,topic:'Present Perfect',source:'وزاري',ministerial:true,q:'They have already (leave).',hint:'بعد already يأتي التصريف الثالث.',answer:'left'},
+{id:'u3e1',unit:3,topic:'First Conditional',source:'AB',q:'If it (rain) tomorrow, we (stay) at home.',hint:'الشرطية الأولى: حال + will.',answer:'rains / will stay'},
+{id:'u3e2',unit:3,topic:'Second Conditional',source:'AB',q:'If I (be) rich, I (travel) the world.',hint:'مع الشرطية الثانية نستخدم would في الجواب.',answer:'were / would travel'},
+{id:'u3e3',unit:3,topic:'Third Conditional',source:'AB',q:'If you (study) hard, you (pass) the exam.',hint:'أعد كتابتها بالشرطية الثالثة (حدث ماضٍ لم يحدث).',answer:'had studied / would have passed'},
+{id:'u3e4',unit:3,topic:'First Conditional',source:'وزاري',ministerial:true,q:'If he (not / hurry), he (miss) the bus.',hint:'لاحظ زمن الجملة الشرطية والحال.',answer:"doesn't hurry / will miss"},
+{id:'u3e5',unit:3,topic:'Second Conditional',source:'AB',q:'If she (have) a job, she (be) happy.',hint:'الشرطية الثانية لمواقف خيالية حالية.',answer:'had / would be'},
+{id:'u4e1',unit:4,topic:'Causative',source:'AB',q:'She (have) her hair (cut) at the salon yesterday.',hint:'تركيب causative: have + شيء + التصريف الثالث.',answer:'had / cut'},
+{id:'u4e2',unit:4,topic:'Wish',source:'AB',q:'I wish I (be) taller.',hint:'بعد wish للماضي نستخدم التصريف الثاني.',answer:'were'},
+{id:'u4e3',unit:4,topic:'Wish',source:'AB',q:'He wishes he (know) her name.',hint:'لاحظ أن الفاعل He لا يغير صيغة الماضي الثاني.',answer:'knew'},
+{id:'u4e4',unit:4,topic:'Causative',source:'AB',q:'They got the house (decorate) before the party.',hint:'got + شيء + التصريف الثالث.',answer:'decorated'},
+{id:'u4e5',unit:4,topic:'Wish',source:'وزاري',ministerial:true,q:'I wish I (not / lose) my phone yesterday.',hint:'wish لحدث ماضٍ: had + تصريف ثالث.',answer:"hadn't lost"},
+{id:'u5e1',unit:5,topic:'Passive',source:'AB',q:'The room (clean) every day.',hint:'المبني للمجهول في الحاضر: is/are + تصريف ثالث.',answer:'is cleaned'},
+{id:'u5e2',unit:5,topic:'Passive',source:'AB',q:'The thief (arrest) yesterday.',hint:'حدث ماضٍ منتهٍ: was + التصريف الثالث.',answer:'was arrested'},
+{id:'u5e3',unit:5,topic:'Relative Clauses',source:'AB',q:'The man (wear) a hat is my uncle.',hint:'ضمير وصل + فعل مستمر بعد الفاعل.',answer:'who is wearing'},
+{id:'u5e4',unit:5,topic:'Relative Clauses',source:'وزاري',ministerial:true,q:'This is the hotel (we / visit) last year.',hint:'ضمير الوصل للمكان: that / which.',answer:'that we visited'},
+{id:'u5e5',unit:5,topic:'Passive',source:'AB',q:'English (speak) in many countries.',hint:'حقيقة عامة في الحاضر.',answer:'is spoken'},
+{id:'u6e1',unit:6,topic:'Passive',source:'AB',q:'The money (save) in the bank yesterday.',hint:'المبني للمجهول في الماضي.',answer:'was saved'},
+{id:'u6e2',unit:6,topic:"Must / Mustn't",source:'AB',q:'You must (not / spend) all your money.',hint:'النفي بعد must يكون بـ not + الفعل المجرد.',answer:'must not spend'},
+{id:'u6e3',unit:6,topic:'Passive',source:'AB',q:'The form (fill) by the clerk yesterday.',hint:'ركّز على زمن الجملة.',answer:'was filled'},
+{id:'u6e4',unit:6,topic:'Should',source:'وزاري',ministerial:true,q:"You (should / mustn't) save some money for the future.",hint:'نصيحة مالية وليس منعاً تاماً.',answer:'should',choices:['should',"mustn't"],correct:0},
+{id:'u6e5',unit:6,topic:'Passive',source:'AB',q:'Interest (add) every month.',hint:'حدث متكرر في الحاضر.',answer:'is added'},
+{id:'u7e1',unit:7,topic:'Gerund',source:'AB',q:'I enjoy (read) stories.',hint:'بعد enjoy يأتي اسم الفعل (V-ing).',answer:'reading'},
+{id:'u7e2',unit:7,topic:'Gerund',source:'AB',q:'She stopped (smoke) last year.',hint:'stop + V-ing بمعنى توقّف عن.',answer:'smoking'},
+{id:'u7e3',unit:7,topic:'Gerund',source:'AB',q:'He is good at (swim).',hint:'بعد أحرف الجر يأتي V-ing.',answer:'swimming'},
+{id:'u7e4',unit:7,topic:'Gerund',source:'وزاري',ministerial:true,q:'You should avoid (make) mistakes.',hint:'avoid + V-ing.',answer:'making'},
+{id:'u7e5',unit:7,topic:'Gerund',source:'AB',q:'(Learn) English is fun.',hint:'الفاعل هنا اسم فعل في أول الجملة.',answer:'Learning'},
+{id:'u8e1',unit:8,topic:'Passive',source:'AB',q:'Trees (plant) every spring.',hint:'جمع في الحاضر: are + تصريف ثالث.',answer:'are planted'},
+{id:'u8e2',unit:8,topic:'Passive',source:'AB',q:'The river (pollute) by factories.',hint:'حقيقة عامة في الحاضر.',answer:'is polluted'},
+{id:'u8e3',unit:8,topic:'Passive',source:'AB',q:'Solar energy (use) more and more now.',hint:'لاحظ كلمة now مع الحاضر.',answer:'is used'},
+{id:'u8e4',unit:8,topic:'Passive',source:'وزاري',ministerial:true,q:'Water must (save) by everyone.',hint:'بعد must يأتي be + التصريف الثالث للمبني للمجهول.',answer:'be saved'},
+{id:'u8e5',unit:8,topic:'Passive',source:'AB',q:'The forest (protect) by law yesterday.',hint:'حدث ماضٍ منتهٍ.',answer:'was protected'}
+];
+/* ============ موسوعة القواعد (23 موضوعاً) ============ */
+const GRAMMAR=[
+{id:'past-both',unit:1,ar:'الماضي البسيط والماضي المستمر',en:'Past Simple & Past Continuous (while / as / when / and)',intro:'نستخدم الماضي المستمر للحدث الطويل الذي كان مستمراً، والماضي البسيط للحدث القصير المفاجئ الذي قطعه.',bullets:['Past Simple: S + V(ed / irregular) | Neg: S + did not + V(base) | Q: Did + S + V(base)?','Past Continuous: S + (was / were) + V-ing','While / As + Past Continuous , Past Simple','When / And + Past Simple (الحدث القصير بعدهما مباشرة)'],examples:[{en:'While I was reading a book, the phone rang.',ar:'بينما كنت أقرأ كتاباً، رنّ الهاتف. (طويل + قصير مفاجئ)'},{en:'She was cooking dinner when the guests arrived.',ar:'كانت تطبخ العشاء عندما وصل الضيوف.'},{en:'They were playing football when it started to rain.',ar:'كانوا يلعبون كرة القدم عندما بدأ المطر.'},{en:'While Ali was having a shower, somebody knocked at the door.',ar:'بينما كان علي يستحمّ، دقّ أحدٌ الباب.'},{en:'I was thinking about you and then you rang me.',ar:'كنت أفكّر فيك ثم رننتَ عليّ.'}]},
+{id:'adj-ed-ing',unit:1,ar:'الصفات (-ed / -ing) والظروف (-ful / -fully)',en:'Adjectives (-ed / -ing) & Adverbs (-ful / -fully)',intro:'الصفات المنتهية بـ (-ed) تصف شعور الشخص نفسه، والمنتهية بـ (-ing) تصف الشيء المسبّب للشعور. والظروف المنتهية بـ (-fully) تصف كيفية حدوث الفعل.',bullets:['-ed: للشعور — I am annoyed / bored / interested','-ing: لوصف المسبب — The lesson is annoying / boring / interesting','-ful صفة: careful, useful, helpful','-fully ظرف: carefully, usefully, helpfully (صفة + ly)'],note:"انتبه وزارياً: He's so annoying (هو مزعج لغيره) مقابل I'm annoyed (أنا منزعج).",examples:[{en:"Why is Zaid always interrupting me? He's so annoying!",ar:'لماذا يقاطعني زيد دائماً؟ إنه مزعج جداً!'},{en:'The film was boring, so I felt bored.',ar:'كان الفيلم مملاً، فشعرت بالملل.'},{en:'Drive carefully! Be careful!',ar:'قُد بحذر! كُن حذراً!'}]},
+{id:'phrasal',unit:1,ar:'الأفعال المركبة وترتيب المفعول به',en:'Phrasal Verbs (Object Order)',intro:'الأفعال المركبة تتكون من فعل + حرف جر أو ظرف، وقد يأتي المفعول به بين جزأي الفعل أو بعدهما حسب نوعه.',bullets:['المفعول اسم: Put on your coat = Put your coat on','المفعول ضمير: Put it on (لا نقول Put on it)','Take off your shoes = Take your shoes off','Look after the baby = Look after her'],examples:[{en:'Put on your coat, please.',ar:'البس معطفك من فضلك.'},{en:'Take your shoes off.',ar:'اخلع حذاءك.'},{en:'I look after my little brother.',ar:'أعتني بأخي الصغير.'}]},
+{id:'prefixes',unit:1,ar:'البوادئ التي تعني العكس',en:'Prefixes Meaning Not (il-, ir-, im-, in-, un-)',intro:'البوادئ (un-, in-, im-, il-, ir-) تُضاف في أول الكلمة لتعطيها معنى العكس أو النفي.',bullets:['un-: unhappy, unfair, unlike','in- / im-: incorrect, impossible, impatient','il-: illegal (قبل L)','ir-: irregular (قبل R)'],examples:[{en:'It is illegal to park here.',ar:'من غير القانوني أن تركن هنا.'},{en:'His answer was incorrect.',ar:'كانت إجابته غير صحيحة.'},{en:'The shapes are irregular.',ar:'الأشكال غير منتظمة.'}]},
+{id:'quantity',unit:1,ar:'المعدود وغير المعدود ومحددات الكمية',en:'Countable / Uncountable & Quantifiers',intro:'نختار (many / a few) مع الأسماء المعدودة الجمع، ونختار (much / a little) مع الأسماء غير المعدودة.',bullets:['many (كثير) / a few (قليل): مع المعدود الجمع (apples, hours, times, people, oranges, minutes)','much (كثير) / a little (قليل): مع غير المعدود (time, space, money, work, food, sleep, exercise, orange juice)'],note:'لاحظ الفرق في الوزاري: time (غير معدود -> much/a little) vs times (مرات، معدود -> many/a few). و exercise (نشاط، غير معدود -> much) vs hours\' sleep... انتبه: hours (ساعات، جمع -> many).',examples:[{en:'How much time do you spend on your homework?',ar:'كم من الوقت تقضي على واجبك؟'},{en:"I've met her a few times.",ar:'التقيتها بضع مرات.'},{en:'There are many apples on the table.',ar:'هناك تفاح كثير على الطاولة.'}]},
+{id:'usedto',unit:1,ar:'صيغة used to والمقارنة مع الماضي',en:'Used to & Comparisons (than / as...as)',intro:'نستخدم used to للعادات والأحوال الماضية التي توقفت الآن، ونستخدم المقارنة للمفاضلة بين شيئين.',bullets:['إثبات: S + used to + V(base) — I used to play football',"نفي: S + didn't use to + V(base)",'سؤال: Did + S + use to + V(base)?','مقارنة: صفة + er + than — as + صفة + as (تساوي)'],examples:[{en:'Life used to be different.',ar:'كانت الحياة مختلفة (في الماضي).'},{en:"He didn't use to smoke.",ar:'لم يكن يدخّن في الماضي.'},{en:'Health is more important than money.',ar:'الصحة أهم من المال.'}]},
+{id:'must',unit:2,ar:'الإلزام والضرورة والمنع',en:'Must / Have to / Need to',intro:"نستخدم must و have to للتعبير عن الإلزام والضرورة، و need to للحاجة، بينما mustn't تعني المنع.",bullets:['must + V(base): إلزام قوي — You must stop',"mustn't + V(base): منع — You mustn't smoke here",'have to / has to: ضرورة خارجية — I have to study','need to + V(base): حاجة — You need to rest'],examples:[{en:'You must obey the law.',ar:'يجب أن تطيع القانون.'},{en:"You mustn't steal.",ar:'ممنوع أن تسرق.'},{en:'She has to go to court.',ar:'عليها الذهاب إلى المحكمة.'}]},
+{id:'should',unit:2,ar:'النصيحة بـ should',en:'Should for Advice',intro:'نستخدم should لإعطاء النصيحة أو التوصية بما هو الأفضل، وهي أخفّ من must.',bullets:['should + V(base): You should study hard',"shouldn't + V(base): You shouldn't drive fast",'سؤال بالنصيحة: Should I ...?'],examples:[{en:'You should tell the truth.',ar:'ينبغي أن تقول الحقيقة.'},{en:"You shouldn't break the law.",ar:'لا ينبغي أن تخالف القانون.'}]},
+{id:'present-perfect',unit:2,ar:'المضارع التام',en:'Present Perfect (have / has + V3)',intro:'يربط المضارع التام الماضي بالحاضر: حدث حصل في وقت غير محدد أو أثره ما زال موجوداً الآن.',bullets:['إثبات: S + have/has + V(pass participle)','نفي: have/has + not + V3','سؤال: Have/Has + S + V3?','دلائل: just, already, yet, ever, never, since, for'],examples:[{en:'I have just finished my homework.',ar:'لقد أنهيت واجبي للتو.'},{en:'They have already left.',ar:'لقد غادروا بالفعل.'},{en:'Have you ever seen a court?',ar:'هل رأيت محكمة من قبل؟'}]},
+{id:'mustnt-neednt',unit:2,ar:"الفرق بين mustn't و needn't",en:"Mustn't vs Needn't",intro:"mustn't تعني المنع (غير مسموح)، بينما needn't تعني عدم الضرورة (لا حاجة).",bullets:["mustn't: ممنوع — You mustn't park here","needn't: لا داعي — You needn't bring a coat",'كلاهما يأتي بعده الفعل المجرد'],examples:[{en:"You mustn't smoke here.",ar:'ممنوع التدخين هنا.'},{en:"You needn't come early.",ar:'لا داعي أن تأتي مبكراً.'}]},
+{id:'cond1',unit:3,ar:'الشرطية الأولى (حقائق واحتمالات)',en:'First Conditional (If + present, will)',intro:'تستخدم لمواقف حقيقية أو محتملة في المستقبل.',bullets:['If + مضارع بسيط , will + فعل مجرد','If it rains, we will stay at home',"النفي: If he doesn't hurry, he will miss the bus"],examples:[{en:'If it rains tomorrow, we will stay at home.',ar:'إذا أمطرت غداً سنبقى في البيت.'},{en:"If he doesn't hurry, he will miss the bus.",ar:'إذا لم يُسرع سيفوته الباص.'}]},
+{id:'cond2',unit:3,ar:'الشرطية الثانية (خيال وحاضر)',en:'Second Conditional (If + past, would)',intro:'تستخدم لمواقف خيالية أو غير حقيقية في الحاضر.',bullets:['If + ماضٍ بسيط , would + فعل مجرد','مع be نستخدم were للجميع: If I were rich','If she had a job, she would be happy'],examples:[{en:'If I were rich, I would travel the world.',ar:'لو كنت غنياً لسافرت حول العالم.'},{en:'If she had a job, she would be happy.',ar:'لو كان لديها عمل لكانت سعيدة.'}]},
+{id:'cond3',unit:3,ar:'الشرطية الثالثة (ندم على الماضي)',en:'Third Conditional (If + had, would have)',intro:'تستخدم للتعبير عن موقف ماضٍ لم يحدث وما كان سيحدث لو تغيّر الشرط.',bullets:['If + had + V3 , would have + V3','If you had studied, you would have passed',"النفي: If I hadn't lost my phone..."],examples:[{en:'If you had studied hard, you would have passed.',ar:'لو درست بجد لنجحت.'}]},
+{id:'causative',unit:4,ar:'تركيب causative (have / get something done)',en:'Causative (have / get something done)',intro:'نستخدم have/get + شيء + V3 عندما يطلب الفاعل من شخص آخر تنفيذ العمل له.',bullets:['S + have/has + object + V3 (had في الماضي)','S + get + object + V3','She had her hair cut.'],examples:[{en:'She had her hair cut at the salon.',ar:'قصّت شعرها عند الحلاق (بواسطة شخص آخر).'},{en:'They got the house decorated.',ar:'زيّنوا البيت (بوساطة غيرهم).'}]},
+{id:'wish',unit:4,ar:'التمني بـ wish',en:'Wish (regrets and unreal wishes)',intro:'نستخدم wish للتعبير عن تمنٍّ لشيء غير حقيقي في الحاضر أو الندم على شيء في الماضي.',bullets:['Wish + ماضٍ بسيط: لأمنية حالية — I wish I were taller',"Wish + had + V3: لندم ماضٍ — I wish I hadn't lost it",'were مع كل الضمائر بعد wish'],examples:[{en:'I wish I were taller.',ar:'ليتني كنت أطول.'},{en:"I wish I hadn't lost my phone.",ar:'ليتني لم أفقد هاتفي.'}]},
+{id:'passive5',unit:5,ar:'المبني للمجهول في السفر',en:'Passive Voice (travel)',intro:'يستخدم عندما يكون المعني بالفعل أهم من الفاعل أو عندما لا نعرف الفاعل.',bullets:['الحاضر: is/are + V3 — English is spoken','الماضي: was/were + V3 — The thief was arrested','مع by + الفاعل عند الحاجة'],examples:[{en:'The room is cleaned every day.',ar:'تُنظّف الغرفة كل يوم.'},{en:'The hotel was booked yesterday.',ar:'حُجز الفندق أمس.'}]},
+{id:'relative5',unit:5,ar:'جمل الوصل (who / which / that)',en:'Relative Clauses',intro:'ضمائر الوصل تربط جملة وصفية بالاسم قبلها لتعطي معلومات إضافية عنه.',bullets:['who: للعاقل — The man who wears a hat','which / that: لغير العاقل — The hotel which we visited','where: للمكان — The beach where we swam'],examples:[{en:'The man who is wearing a hat is my uncle.',ar:'الرجل الذي يلبس قبعة هو عمي.'},{en:'This is the hotel that we visited.',ar:'هذا هو الفندق الذي زرناه.'}]},
+{id:'passive6',unit:6,ar:'المبني للمجهول في الأموال والمصارف',en:'Passive Voice (money & banking)',intro:'في سياق المال والمصارف نركّز على العملية نفسها: تُدَّخر الأموال، تُضاف الفائدة، تُملأ الاستمارات.',bullets:['was/were + V3 للماضي — The form was filled','is/are + V3 للحاضر المتكرر — Interest is added','must be + V3 بعد أفعال الإلزام'],examples:[{en:'The money was saved in the bank.',ar:'حُفظ المال في المصرف.'},{en:'Interest is added every month.',ar:'تُضاف الفائدة كل شهر.'}]},
+{id:'must6',unit:6,ar:'الإلزام في الإنفاق والادخار',en:'Must / Should (spending advice)',intro:'نفرّق بين المنع (mustn\'t) والنصيحة (should) في القرارات المالية.',bullets:['must not + V(base)','should + V(base) للنصيحة','have to للضرورة الخارجية'],examples:[{en:"You mustn't spend all your money.",ar:'لا يجوز أن تنفق كل مالك.'},{en:'You should save some money.',ar:'ينبغي أن تدّخر بعض المال.'}]},
+{id:'by-agent',unit:6,ar:'ذكر الفاعل بـ by',en:'Passive with by-agent',intro:'نذكر الفاعل بـ by عندما يكون مهماً أو معروفاً للمتلقي.',bullets:['V passive + by + agent','The form was filled by the clerk','Trees are planted by farmers'],examples:[{en:'The form was filled by the clerk.',ar:'مُلئت الاستمارة من قبل الموظف.'}]},
+{id:'gerund7',unit:7,ar:'اسم الفعل (Gerund)',en:'Gerunds (V-ing)',intro:'اسم الفعل هو الفعل مضافاً إليه ing ويعمل عمل الاسم فاعلاً أو مفعولاً به.',bullets:['enjoy / avoid / stop (عن) + V-ing','بعد أحرف الجر: good at swimming','في أول الجملة فاعلاً: Learning English is fun'],examples:[{en:'I enjoy reading stories.',ar:'أستمتع بقراءة القصص.'},{en:'Learning English is fun.',ar:'تعلّم الإنجليزية ممتع.'}]},
+{id:'passive8',unit:8,ar:'المبني للمجهول وحماية البيئة',en:'Passive Voice (environment)',intro:'للتعبير عن إجراءات حماية الموارد الطبيعية نستخدم المبني للمجهول بكثرة.',bullets:['are + V3 للجمع الحاضر — Trees are planted','is + V3 للمفرد — The river is polluted','must be + V3 للإلزام البيئي'],examples:[{en:'Trees are planted every spring.',ar:'تُزرع الأشجار كل ربيع.'},{en:'Water must be saved by everyone.',ar:'يجب أن يحفظ الجميع الماء.'}]},
+{id:'future-passive',unit:8,ar:'المبني للمجهول للمستقبل',en:'Future Passive (will be + V3)',intro:'لخطط مستقبلية بيئية نستخدم will be + التصريف الثالث.',bullets:['will be + V3','Solar energy will be used more',"النفي: won't be + V3"],examples:[{en:'More trees will be planted next year.',ar:'ستُزرع أشجار أكثر السنة القادمة.'}]}
+];
+/* ============ الوحدات الثماني ============ */
+function byUnit(list,n){return list.filter(function(x){return x.unit===n;});}
+const UNITS=[
+{n:1,ar:'الصحة والحياة',en:'My toe is bleeding',emoji:'🏥',desc:'المشاكل الصحية، الماضي البسيط والمستمر، الصفات، الأفعال المركبة، البوادئ، المعدود وغير المعدود، و used to.',vocab:U1_VOCAB},
+{n:2,ar:'القانون والنظام',en:'Law and Order',emoji:'🛡️',desc:'القانون والعدالة، الإلزام والمنع بـ must، النصيحة بـ should، والمضارع التام.',vocab:U2_VOCAB},
+{n:3,ar:'المهن والفرص',en:'Careers & Opportunities',emoji:'💼',desc:'المهن واختيار المستقبل، والجمل الشرطية الثلاثة.',vocab:U3_VOCAB},
+{n:4,ar:'المراجعة والترسيخ',en:'Revision & Business',emoji:'📊',desc:'مراجعة وترسيخ مع عالم الأعمال، تركيب causative والتمني wish.',vocab:U4_VOCAB},
+{n:5,ar:'السياحة والإجازات',en:'Tourism and Holidays',emoji:'🌍',desc:'السفر والإجازات، المبني للمجهول وجمل الوصل.',vocab:U5_VOCAB},
+{n:6,ar:'المال والمصارف',en:'Money and Banking',emoji:'💰',desc:'الأموال والمصارف، الصرف والادخار والمبني للمجهول.',vocab:U6_VOCAB},
+{n:7,ar:'التعليم والتعلم',en:'Education and Learning',emoji:'🎓',desc:'التعليم والجامعات والمنح الدراسية، واسم الفعل.',vocab:U7_VOCAB},
+{n:8,ar:'مواردنا الطبيعية',en:'Our Natural Resources',emoji:'🌿',desc:'الموارد الطبيعية والبيئة، والمبني للمجهول لحماية الطبيعة.',vocab:U8_VOCAB}
+];
+UNITS.forEach(function(u){u.exercises=byUnit(EXERCISES,u.n);u.grammar=byUnit(GRAMMAR,u.n);});
+const totalVocab=UNITS.reduce(function(a,u){return a+u.vocab.length;},0);
+const totalExercises=EXERCISES.length;
+
+/* ============ الأدب: كبرياء وهوى / كما تشاء ============ */
+const LIT_WORKS=[
+{id:'pp',ar:'كبرياء وهوى',en:'Pride & Prejudice',sub:'Austen',emoji:'💜',authorAr:'جين أوستن',authorEn:'Jane Austen',dates:'16 ديسمبر 1775 - 18 يوليو 1817',
+authorEnText:"Jane Austen was an English writer born on 16th December 1775 in Steventon, Hampshire. She was the seventh child of eight, daughter of George and Cassandra Austen. She lived famously in Bath, passed away on 18th July 1817 in Winchester, and never married. Pride and Prejudice (originally 'First Impressions' in 1796) was published anonymously in 1813 and sold for £110.",
+authorArText:'جين أوستن: كاتبة انكليزية وُلدت عام 1775 في قرية ستيفنتون في مقاطعة هامبشاير، وكانت الطفلة السابعة من ثمانية أطفال لوالديها جورج وكاساندرا أوستن. عاشت فترة مشهورة في مدينة باث، وتوفيت عام 1817 في وينشستر ولم تتزوج أبداً. نُشرت رواية «كبرياء وهوى» (التي كان عنوانها الأصلي «الانطباعات الأولى» عام 1796) دون اسم المؤلف عام 1813 وبِيعت مقابل 110 جنيهات.',
+characters:[
+{name:'Elizabeth Bennet',role:'البطلة الرئيسية',facts:['ذكية حادّة الذهن، ذات روح مرحة وحيوية','تسمع إهانة دارسي لها وتجد الأمر مضحكاً لا مهيناً','مستقلّة، لا تتحمّل الغرور','ترفض خطبة دارسي الأولى بغضب','تكتشف خطأها في تصديق ويكهام وتتغيّر نظرتها لدارسي','تقبل خطبة دارسي الثانية']},
+{name:'Mr Darcy',role:'البطل الرئيسي',facts:['غنيّ وسيم لكنه يبدو متعجرفاً','يرفض الرقص مع إليزابيث في الحفلة','ينجذب لإليزابيث تدريجياً','يتقدّم لإليزابيث ويذكر فقرها فترفضه','يكتب رسالة يشرح فيها حقيقة ويكهام','يساعد عائلة بينيت سراً ويتقدّم للمرة الثانية']},
+{name:'Jane Bennet',role:'الأخت الكبرى',facts:['لطيفة وهادئة ومحبوبة من الجميع','تقع في حب Mr Bingley']},
+{name:'Mr Bingley',role:'صديق دارسي',facts:['أعزب غنيّ انتقل إلى Netherfield Park','يقع في حب Jane Bennet']}
+],
+sections:[
+{title:'Section 1 — وصول Bingley إلى الحي',text:'يصل خبر انتقال Mr Bingley، وهو أعزب ذو دخل سنوي كبير، إلى المنطقة. ترى Mrs Bennet أن زواجاً محتملاً من إحدى بناتها فرصة مهمّة وتلحّ على زوجها أن يزوره. بعد نقاش ساخر يزور Mr Bennet جاره الجديد، ثم يعود Bingley مع شقيقتيه وصديقه Mr Darcy ويحضرون الحفلة.'},
+{title:'Section 2 — الحفلة ولقاء Darcy',text:'في الحفلة يلاحظ Darcy إليزابيث ثم يرفض الرقص معها بغرور قائلاً إنها ليست جميلة بما يكفي لإغوائه، بينما ينجذب Bingley إلى Jane ويرقص معها.'},
+{title:'Section 3 — زيارة Jane وحديث عائلة Bingley',text:'تمرّض Jane فتبقى عند عائلة Bingley، وتزورها إليزابيث فتتسع معرفتها بعائلة Bingley وبصديقه Darcy.'},
+{title:'Section 4 — رواية Wickham عن Darcy',text:'يقنع الضابط Wickham إليزابيث بأن Darcy ظلمه في الماضي، فتتعمّق كراهيتها لـ Darcy وتتأثر أحكامها ضده.'},
+{title:'Section 5 — عرض الزواج ورفض Elizabeth',text:'يتقدّم Darcy لخطبة إليزابيث لكنه يذكر بغرور فقر عائلتها، فترفضه بغضب وتتهمه بما فعله بـ Wickham وJane.'},
+{title:'Section 6 — الرسالة وتغيّر المشاعر',text:'يكتب Darcy رسالة يشرح فيها حقيقة Wickham وحقيقة مشاعر Jane وبينغلي، فتعيد إليزابيث تقييم حكمها المتسرّع وتتغيّر مشاعرها نحوه.'}
+],
+ab:[
+{q:"Mr Bingley is looking to live in the Bennets' estate.",answer:'خطأ',reason:'المقتطف يوضّح أن Mr Bingley انتقل إلى Netherfield Park؛ لا يقول إنه يريد السكن في مُلك عائلة Bennet.'},
+{q:'Mr Bingley rented Netherfield Park.',answer:'صح',reason:'استأجر Bingley حديقة نيثرفيلد بعد انتقاله إلى الحي كما يذكر المقتطف.'},
+{q:"Elizabeth accepted Mr Darcy's first proposal.",answer:'خطأ',reason:'رفضت إليزابيث عرض دارسي الأول بغضب في القسم الخامس.'},
+{q:'Mr Darcy refused to dance with Elizabeth at the party.',answer:'صح',reason:'رفض دارسي الرقص مع إليزابيث في الحفلة بتعجرف في القسم الثاني.'}
+],
+quiz:[
+{q:'Where was Mr Bingley living at the beginning of the novel?',options:['Netherfield Park','Pemberley','Longbourn','Rosings'],answer:0},
+{q:'Who does Elizabeth first dislike because of his pride?',options:['Mr Bingley','Mr Wickham','Mr Darcy','Mr Collins'],answer:2},
+{q:'Who tells Elizabeth lies about Mr Darcy?',options:['Jane','Wickham','Charlotte','Mrs Bennet'],answer:1},
+{q:"How does Elizabeth feel after reading Darcy's letter?",options:['More angry','She realises she was wrong','She leaves Hertfordshire','She accepts Wickham'],answer:1},
+{q:'What was the original title of Pride and Prejudice?',options:['Sense and Sensibility','First Impressions','Emma','Mansfield Park'],answer:1}
+]},
+{id:'ay',ar:'كما تشاء',en:'As You Like It',sub:'Shakespeare',emoji:'🎭',authorAr:'وليام شكسبير',authorEn:'William Shakespeare',dates:'1564 - 1616',
+authorEnText:'William Shakespeare was an English playwright and poet born in Stratford-upon-Avon in 1564. He is widely regarded as the greatest writer in the English language. As You Like It, written around 1599, is a pastoral comedy set mainly in the Forest of Arden. It tells the story of Rosalind, who escapes to the forest disguised as a young man named Ganymede, and Orlando, who also flees there. The play ends with marriages and reconciliation.',
+authorArText:'وليام شكسبير: كاتب مسرحي وشاعر انكليزي وُلد في ستراتفورد-أبون-آفون عام 1564، ويُعدّ من أعظم كتّاب اللغة الانكليزية. مسرحية «كما تشاء» كُتبت نحو عام 1599 وهي كوميدية ريفية تدور أحداثها الرئيسة في غابة أردن، وتحكي قصة روزاليند التي تهرب إلى الغابة متخفية باسم الشاب غانيميد، وأورلاندو الذي يهرب إليها أيضاً، وتنتهي المسرحية بالزواج والمصالحة.',
+characters:[
+{name:'Rosalind',role:'البطلة الرئيسية',facts:['ابنة الدوق سينيور — تقع في حب أورلاندو','يُبعدها عمّها فتهرب إلى غابة أردن','تتنكّر باسم غانيميد','تختبر حبّ أورلاندو من خلال التنكّر','تكشف عن هويتها وتتزوّج أورلاندو']},
+{name:'Orlando',role:'البطل الرئيسي',facts:['الابن الأصغر للسير روالند — يعامله أخوه بقسوة','يفوز بمباراة المصارعة ويقع في حب روزاليند','يهرب ويعلّق قصائد عن روزاليند على الأشجار','ينقذ أخاه أوليفر من لبؤة جائعة']},
+{name:'Oliver & Celia',role:'الأخ وابنة العم',facts:['Oliver: يُسيء معاملة أورلاندو ويتحوّل بعد إنقاذه','Celia: ابنة عمه المخلصة التي تهرب معها إلى الغابة']}
+],
+sections:[
+{title:'Section 1 — الخلاف بين Orlando وOliver',text:'يعيش Orlando تحت معاملة قاسية من أخيه Oliver ويشتكي إلى خادم عجوز. يعرف Oliver أن Orlando ينوي مصارعة Charles فيدفعه إلى مواجهته، فيفوز Orlando ويلتقي بـ Rosalind فيقعان في الحب.'},
+{title:'Section 2 — الهروب والتنكر في غابة Arden',text:'يُبعد الدوق المغتصبُ Rosalind عن البلاط، فتهرب مع ابنة عمّها Celia إلى غابة Arden متنكّرة بزيّ شاب تسمّي نفسها Ganymede.'},
+{title:'Section 3 — قصائد Orlando ولقاؤه بـ Ganymede',text:'يهرّب Orlando إلى الغابة أيضاً ويعلّق قصائد حبّ عن Rosalind على الأشجار، ثم يلتقي بـ Ganymede دون أن يعرف أنها Rosalind.'},
+{title:'Section 4 — Phoebe وSilvius وGanymede',text:'يعلم Ganymede (وهي Rosalind في الحقيقة) الراعيةَ Phoebe وSilvius درساً في الحب الحقيقي وازدواجية المشاعر.'},
+{title:'Section 5 — إنقاذ Oliver وإصابة Orlando',text:'ينقذ Orlando أخاه Oliver من لبؤة جائعة في الغابة، ويُصاب هو في القتال، فيتغيّر قلب Oliver ويتصالح الأخوان.'},
+{title:'Section 6 — المصالحات والزواج والعودة إلى البلاط',text:'تكشف Rosalind عن هويتها، ويتزوّج Orlando بها، ويتزوج Silvius بـ Phoebe، ويتصالح الدوقان ويعود الجميع إلى البلاط.'}
+],
+ab:[
+{q:'Rosalind disguised herself as Ganymede.',answer:'صح',reason:'تنكّرت روزاليند بزيّ شاب واسمت نفسها Ganymede في غابة أردن.'},
+{q:'Orlando lost the wrestling match against Charles.',answer:'خطأ',reason:'فاز Orlando بالمصارعة ضد Charles في القسم الأول.'},
+{q:'Oliver treated Orlando kindly at the beginning.',answer:'خطأ',reason:'عامل Oliver أخاه بقسوة وحرمته من حقوقه منذ البداية.'},
+{q:'Orlando saved Oliver from a lioness.',answer:'صح',reason:'أنقذ Orlando أخاه Oliver من لبؤة جائعة في الغابة.'}
+],
+quiz:[
+{q:'Where is most of As You Like It set?',options:['The court only','The Forest of Arden','Venice','London'],answer:1},
+{q:'What name does Rosalind use in disguise?',options:['Aliena','Ganymede','Phoebe','Celia'],answer:1},
+{q:'Who does Orlando defeat in wrestling?',options:['Oliver','The Duke Senior','Charles','Silvius'],answer:2},
+{q:'What does Orlando hang on the trees in the forest?',options:['Letters','Poems about Rosalind','Flags','Pictures'],answer:1},
+{q:'How does the play end?',options:['With a battle','With marriages and reconciliation','With Rosalind leaving forever','With Orlando becoming duke'],answer:1}
+]}
+];
+/* ============ منطق التطبيق ============ */
+const $=function(s){return document.querySelector(s);};
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function norm(s){return String(s||'').toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\s\d_.,;:!?'"()[\]{}<>|/\\\-+*#@~`]/g,' ');}
+const LS_KEY='english6_preview_v1';
+let store={known:{},done:{},big:false,night:false,quizBest:{}};
+try{const raw=localStorage.getItem(LS_KEY);if(raw){const p=JSON.parse(raw);if(p&&typeof p==='object')store=Object.assign(store,p);}}catch(e){}
+function saveStore(){try{localStorage.setItem(LS_KEY,JSON.stringify(store));}catch(e){}}
+let S={view:'home',unit:1,unitTab:'vocab',lit:'pp',litTab:'author',searchFilter:'all',query:'',selfTest:false,openAcc:{},quizRun:0,pendingTopic:null};
+function speak(text){try{if(window.AndroidTTS&&window.AndroidTTS.available()){window.AndroidTTS.speak(text,0.9);return;}}catch(e){}try{const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}catch(e){}}
+function doneCount(){return EXERCISES.filter(function(e){return store.done[e.id];}).length;}
+function go(view){S.view=view;window.scrollTo(0,0);render();}
+function goUnit(n,tab){S.unit=n;if(tab)S.unitTab=tab;go('unit');}
+function goLit(id,tab){S.lit=id;if(tab)S.litTab=tab;go('literature');}
+
+function renderNav(){
+  const items=[['home','🏠','الرئيسية'],['unit','📘','الوحدات'],['grammar','✏️','القواعد'],['exercises','☑️','التمارين'],['literature','📖','الأدب']];
+  $('#bottomNav').innerHTML=items.map(function(it){
+    const on=(S.view===it[0]||(it[0]==='unit'&&S.view==='units'))?' on':'';
+    return '<button type="button" class="navbtn'+on+'" data-act="nav" data-v="'+it[0]+'"><span class="ni">'+it[1]+'</span>'+it[2]+'</button>';
+  }).join('');
+  const subs={home:'المنهج الجديد 2027 · 8 وحدات',unit:'المنهج الجديد 2027 · 8 وحدات',units:'المنهج الجديد 2027 · 8 وحدات',grammar:'موسوعة القواعد · 23 موضوعاً',exercises:'كتاب النشاط AB والأسئلة الوزارية',literature:'الأدب المقرر · كبرياء وهوى / كما تشاء',search:'بحث شامل في كل المحتوى'};
+  $('#topSub').textContent=subs[S.view]||subs.home;
+}
+function render(){renderNav();const app=$('#app');
+  if(S.view==='home')app.innerHTML=viewHome();
+  else if(S.view==='unit'||S.view==='units')app.innerHTML=viewUnit();
+  else if(S.view==='grammar')app.innerHTML=viewGrammarAll();
+  else if(S.view==='exercises')app.innerHTML=viewExercisesAll();
+  else if(S.view==='literature')app.innerHTML=viewLit();
+  else if(S.view==='search')app.innerHTML=viewSearch();
+}
+function statHero(){
+  const d=doneCount(),pct=totalExercises?Math.round(d/totalExercises*100):0;
+  return '<section class="hero"><span class="pill" dir="ltr">6th Preparatory · Iraq Curriculum 2027 🎓</span>'
+    +'<h1>رفيقك الذكي للغة الإنجليزية</h1>'
+    +'<p>جميع الوحدات الثماني، شروحات القواعد الكاملة، تمارين كتاب النشاط والوزاريات، وقصتا الأدب.</p>'
+    +'<div class="stats">'
+    +'<div class="stat"><b>'+GRAMMAR.length+'</b><span>موضوع قواعد</span></div>'
+    +'<div class="stat"><b>'+d+'/'+totalExercises+'</b><span>تمارين منجزة</span></div>'
+    +'<div class="stat"><b>+'+totalVocab+'</b><span>مفردة منهجية</span></div>'
+    +'</div></section>'
+    +'<div class="progress"><i style="width:'+pct+'%"></i></div>'
+    +'<div class="prog-row"><span>تقدّمك في التمارين</span><span dir="ltr">'+pct+'%</span></div>';
+}
+function viewHome(){
+  let h=statHero();
+  h+='<div class="section-h"><h2>⚡ الوصول السريع</h2></div><div class="grid2">'
+    +'<button type="button" class="qcard" data-act="nav" data-v="grammar"><span class="ic">🧠</span><span><b>موسوعة القواعد</b><span>'+GRAMMAR.length+' قاعدة وجدولاً</span></span></button>'
+    +'<button type="button" class="qcard" data-act="nav" data-v="exercises"><span class="ic">✍️</span><span><b>التمارين والوزاريات</b><span>اختبر نفسك تفاعلياً</span></span></button>'
+    +'<button type="button" class="qcard" data-act="lit-go" data-id="pp"><span class="ic">💜</span><span><b>كبرياء وهوى</b><span dir="ltr">Pride &amp; Prejudice · AB + أقسام 6</span></span></button>'
+    +'<button type="button" class="qcard" data-act="lit-go" data-id="ay"><span class="ic">🎭</span><span><b>كما تشاء</b><span dir="ltr">As You Like It · AB + أقسام 6</span></span></button>'
+    +'</div>';
+  h+='<div class="section-h"><h2>📚 الوحدات الدراسية (1 - 8)</h2><button type="button" class="linkish" data-act="nav" data-v="units">عرض الكل ←</button></div><div class="grid2">';
+  UNITS.forEach(function(u){h+=unitCard(u);});
+  h+='</div>';
+  return h;
+}
+function unitCard(u){
+  return '<button type="button" class="ucard" data-act="unit-open" data-n="'+u.n+'">'
+    +'<span class="top"><span class="emo">'+u.emoji+'</span><span class="ubadge">U'+u.n+'</span></span>'
+    +'<h3>'+esc(u.ar)+'</h3><div class="en-name" dir="ltr" style="text-align:end">'+esc(u.en)+'</div>'
+    +'<span class="chips"><span class="chip">'+u.vocab.length+' مفردة</span><span class="chip">'+u.grammar.length+' قواعد</span><span class="chip">'+u.exercises.length+' تمرين</span></span></button>';
+}
+function viewUnit(){
+  const u=UNITS[S.unit-1];
+  let h='<div class="pills">';
+  UNITS.forEach(function(x){h+='<button type="button" class="pill-u'+(x.n===S.unit?' on':'')+'" data-act="unit-pill" data-n="'+x.n+'">'+x.emoji+' الوحدة '+x.n+'</button>';});
+  h+='</div>';
+  h+='<div class="unitcard"><span class="ub">U'+u.n+' · الوحدة '+u.n+'</span>'
+    +'<h2>'+u.emoji+' '+esc(u.ar)+'</h2><div class="en-name" dir="ltr" style="text-align:end">'+esc(u.en)+'</div>'
+    +'<p>'+esc(u.desc)+'</p></div>';
+  const tabs=[['vocab','📝','المفردات'],['grammar','📐','القواعد'],['exercises','✍️','التمارين'],['quiz','🎯','اختبار']];
+  h+='<div class="tabs">'+tabs.map(function(t){return '<button type="button" class="tab'+(S.unitTab===t[0]?' on':'')+'" data-act="unit-tab" data-t="'+t[0]+'"><span class="ti">'+t[1]+'</span>'+t[2]+'</button>';}).join('')+'</div>';
+  if(S.unitTab==='vocab')h+=vocabList(u);
+  else if(S.unitTab==='grammar')h+=grammarList(u.grammar,true);
+  else if(S.unitTab==='exercises')h+=exercisesList(u.exercises,u.n+'-'+u.n);
+  else if(S.unitTab==='quiz')h+=quizBlock(unitQuizItems(u),'u'+u.n,'اختبار الوحدة '+u.n);
+  return h;
+}
+function vocabList(u){
+  let h='<div class="card"><div class="card-h"><h3>📝 المفردات الأساسية</h3><span class="sub">'+u.vocab.length+' كلمة ومصطلح</span></div>';
+  u.vocab.forEach(function(w,i){
+    const key='u'+u.n+':'+w.w,known=!!store.known[key];
+    h+='<button type="button" class="vrow'+(known?' known':'')+'" data-act="vocab-toggle" data-k="'+esc(key)+'">'
+      +'<span class="grow"><span class="w" dir="ltr">'+esc(w.w)+'</span><div class="m">'+esc(w.m)+'</div></span>'
+      +'<span class="chip cat">'+esc(w.cat)+'</span><span class="tick">✓ معروفة</span>'
+      +'<span class="speak" data-act="speak" data-t="'+esc(w.w)+'" role="button" aria-label="نطق">🔊</span></button>';
+  });
+  h+='<p style="color:var(--muted);margin:.4rem 0 0">اضغط على أي كلمة لتحديدها كمعروفة، وحفظك يبقى في جهازك.</p></div>';
+  return h;
+}
+function grammarList(topics,openFirst){
+  let h='';
+  topics.forEach(function(t,i){
+    const open=(S.pendingTopic===t.id)||(openFirst&&i===0&&S.pendingTopic==null);
+    h+=grammarCard(t,open);
+  });
+  if(S.pendingTopic)S.pendingTopic=null;
+  return h;
+}
+function grammarCard(t,forceOpen){
+  const open=forceOpen||!!S.openAcc[t.id];
+  let h='<div class="acc'+(open?' open':'')+'" data-acc="'+t.id+'">'
+    +'<button type="button" class="acc-h" data-act="acc-toggle" data-id="'+t.id+'">'
+    +'<span class="car">▼</span><span class="tt"><span class="ar-t">'+esc(t.ar)+'</span></span>'
+    +'<span class="en-t" dir="ltr">'+esc(t.en)+'</span><span class="ubadge">U'+t.unit+'</span></button>'
+    +'<div class="acc-b">'
+    +'<div class="introbox">'+esc(t.intro)+'</div>'
+    +'<div class="formulabox"><h4>📐 القاعدة والصيغة:</h4><ul>'+t.bullets.map(function(b){return '<li>'+esc(b)+'</li>';}).join('')+'</ul></div>';
+  if(t.note)h+='<div class="notebox">💡 <b>ملاحظة وزارية مهمة:</b> '+esc(t.note)+'</div>';
+  h+='<div class="examples-h">أمثلة محلولة:</div>'+t.examples.map(function(x){
+    return '<div class="excard2"><div class="en" dir="ltr">'+esc(x.en)+' <button type="button" class="speak" data-act="speak" data-t="'+esc(x.en)+'" aria-label="نطق">🔊</button></div><div class="ar">'+esc(x.ar)+'</div></div>';
+  }).join('');
+  h+='</div></div>';
+  return h;
+}
+function exerciseCard(e){
+  const done=!!store.done[e.id];
+  const srcBadge=e.ministerial?'<span class="badge min">⭐ وزاري</span>':'<span class="badge ab">📘 '+esc(e.source)+'</span>';
+  let h='<div class="card excard" data-ex="'+e.id+'">'
+    +'<div class="ex-meta"><span class="ubadge">U'+e.unit+'</span>'+srcBadge+'<span class="badge topic" dir="ltr">'+esc(e.topic)+'</span>'
+    +'<button type="button" class="donebtn'+(done?' on':'')+'" data-act="done-toggle" data-id="'+e.id+'">'+(done?'✓ منجز':'إنجاز')+'</button></div>'
+    +'<div class="exq" dir="ltr">'+esc(e.q)+'</div>'
+    +'<div class="exhint">'+esc(e.hint)+'</div>';
+  if(e.choices){
+    h+='<div class="choices">'+e.choices.map(function(c,i){return '<button type="button" class="choice" data-act="choice" data-ex="'+e.id+'" data-i="'+i+'" dir="ltr">'+esc(c)+'</button>';}).join('')+'</div>';
+  }
+  if(!S.selfTest){
+    h+='<div class="btnrow"><button type="button" class="btn" data-act="show-answer" data-id="'+e.id+'">👁️ إظهار الحل والشرح</button></div>'
+      +'<div class="answerbox"><div class="a">الحل: <b dir="ltr">'+esc(e.answer)+'</b></div>'
+      +(e.explain?'<div class="x">الشرح: '+esc(e.explain)+'</div>':'')+'</div>';
+  }
+  h+='</div>';
+  return h;
+}
+function exercisesHeader(count){
+  return '<div class="selftestbar"><span class="cnt">'+count+' تمرين وسؤال وزاري</span>'
+    +'<button type="button" class="stbtn'+(S.selfTest?' off':'')+'" data-act="selftest-toggle">🙈 '+(S.selfTest?'إلغاء وضع الاختبار الذاتي':'وضع الاختبار الذاتي (الحل مخفي)')+'</button></div>';
+}
+function exercisesList(list,key){
+  let h=exercisesHeader(list.length);
+  if(!list.length)h+='<div class="empty">لا توجد تمارين هنا بعد.</div>';
+  list.forEach(function(e){h+=exerciseCard(e);});
+  return h;
+}
+function unitQuizItems(u){
+  return u.exercises.map(function(e,i){
+    if(e.choices)return {q:e.q,options:e.choices.slice(),answer:e.correct,why:e.hint};
+    const others=u.exercises.filter(function(x){return x.id!==e.id;});
+    const d1=others[(i)%others.length].answer, d2=others[(i+2)%others.length].answer;
+    const opts=[e.answer,d1,d2];const shift=i%3;const rot=opts.slice(shift).concat(opts.slice(0,shift));
+    return {q:e.q,options:rot,answer:(0-shift+3)%3,why:e.hint};
+  });
+}
+function quizBlock(items,bestKey,title){
+  const best=store.quizBest[bestKey];
+  let h='<div class="card"><div class="card-h"><h3>🎯 '+esc(title)+'</h3><span class="sub">'+items.length+' أسئلة'+(best!=null?' · أفضل نتيجة: '+best+'/'+items.length:'')+'</span></div>';
+  h+='<div class="quizrun" data-best="'+esc(bestKey)+'">';
+  items.forEach(function(it,qi){
+    h+='<div style="margin-bottom:1.1rem"><div class="quiz-q" dir="ltr">'+(qi+1)+'. '+esc(it.q)+'</div>';
+    it.options.forEach(function(op,oi){
+      h+='<button type="button" class="qopt" dir="ltr" data-act="quiz-opt" data-q="'+qi+'" data-i="'+oi+'">'+esc(op)+'</button>';
+    });
+    h+='<div class="qwhy" style="display:none;color:var(--muted);line-height:1.8;margin-top:.3rem">'+esc(it.why||'')+'</div></div>';
+  });
+  h+='<div class="scorebox" style="display:none"><div class="big"></div><div class="scoremsg"></div><div class="btnrow" style="justify-content:center"><button type="button" class="btn solid" data-act="quiz-retry">🔄 إعادة الاختبار</button></div></div>';
+  h+='</div></div>';
+  return h;
+}
+function viewGrammarAll(){
+  let h='<div class="section-h"><h2>🧠 موسوعة القواعد</h2><span class="chip">'+GRAMMAR.length+' موضوعاً</span></div>';
+  h+=grammarList(GRAMMAR,false);
+  return h;
+}
+function viewExercisesAll(){
+  let h='<div class="section-h"><h2>✍️ التمارين والوزاريات</h2><span class="chip">'+doneCount()+'/'+totalExercises+' منجز</span></div>';
+  h+=exercisesList(EXERCISES,'all');
+  return h;
+}
+function viewLit(){
+  const w=LIT_WORKS.find(function(x){return x.id===S.lit;})||LIT_WORKS[0];
+  let h='<div class="works">'+LIT_WORKS.map(function(x){
+    return '<button type="button" class="work'+(x.id===w.id?' on':'')+'" data-act="lit-work" data-id="'+x.id+'"><div style="font-size:1.4rem">'+x.emoji+'</div><div class="wn">'+esc(x.ar)+'</div><div class="ws" dir="ltr">'+esc(x.en)+' · '+esc(x.sub)+'</div></button>';
+  }).join('')+'</div>';
+  const tabs=[['author','👤','المؤلف والشخصيات'],['sections','📖','الأقسام 1-6'],['ab','📝','تمارين AB'],['quiz','🎯','اختبار']];
+  h+='<div class="tabs" style="grid-template-columns:repeat(4,1fr)">'+tabs.map(function(t){return '<button type="button" class="tab'+(S.litTab===t[0]?' on':'')+'" data-act="lit-tab" data-t="'+t[0]+'"><span class="ti">'+t[1]+'</span>'+t[2]+'</button>';}).join('')+'</div>';
+  if(S.litTab==='author'){
+    h+='<div class="card"><div class="card-h"><h3>✍️ '+esc(w.authorAr)+' · <span dir="ltr">'+esc(w.authorEn)+'</span></h3></div>'
+      +'<div style="color:var(--muted);margin-bottom:.6rem;text-align:center">'+esc(w.dates)+'</div>'
+      +'<div class="authorbox en" dir="ltr">'+esc(w.authorEnText)+'</div>'
+      +'<div class="authorbox">'+esc(w.authorArText)+'</div></div>';
+    h+='<div class="card"><h3 style="margin-bottom:.7rem">🎭 الشخصيات</h3>';
+    w.characters.forEach(function(c){
+      h+='<div style="border:1px solid var(--line);border-radius:.8rem;padding:.8rem .9rem;margin-bottom:.6rem;background:var(--card2)"><span class="char-name" dir="ltr">'+esc(c.name)+'</span> <span style="color:var(--muted)">— '+esc(c.role)+'</span><ul style="margin:.4rem 0 0;padding-inline-start:1.2rem;line-height:1.9">'+c.facts.map(function(f){return '<li>'+esc(f)+'</li>';}).join('')+'</ul></div>';
+    });
+    h+='</div>';
+  }else if(S.litTab==='sections'){
+    w.sections.forEach(function(s,i){
+      const id='sec-'+w.id+'-'+i,open=!!S.openAcc[id];
+      h+='<div class="acc'+(open?' open':'')+'"><button type="button" class="acc-h" data-act="acc-toggle" data-id="'+id+'"><span class="car">▼</span><span class="tt"><span class="ar-t" style="font-size:1rem">'+esc(s.title)+'</span></span></button>'
+        +'<div class="acc-b"><p style="line-height:2;margin:.2rem 0 0">'+esc(s.text)+'</p></div></div>';
+    });
+  }else if(S.litTab==='ab'){
+    h+='<div class="selftestbar"><span class="cnt">'+w.ab.length+' فقرة (صح / خطأ مع السبب)</span></div>';
+    w.ab.forEach(function(it,i){
+      h+='<div class="card abcard"><div class="exq" dir="ltr">'+(i+1)+'. '+esc(it.q)+'</div>'
+        +'<div class="btnrow"><button type="button" class="btn" data-act="ab-show">👁️ إظهار الجواب والسبب</button></div>'
+        +'<div class="answerbox"><div class="a"><b>'+esc(it.answer)+'</b></div><div class="x">السبب: '+esc(it.reason)+'</div></div></div>';
+    });
+  }else if(S.litTab==='quiz'){
+    h+=quizBlock(w.quiz,'lit-'+w.id,'اختبار '+w.ar);
+  }
+  return h;
+}
+function searchResults(){
+  const q=norm(S.query),f=S.searchFilter,out=[];
+  if(!q)return out;
+  function has(s){return norm(s).indexOf(q)>-1;}
+  if(f==='all'||f==='units')UNITS.forEach(function(u){if(has(u.ar+' '+u.en+' '+u.desc))out.push({kind:'وحدة',title:'U'+u.n+' · '+u.ar,sub:u.en+' — '+u.desc,act:'unit-open',n:u.n,tab:'vocab'});});
+  if(f==='all'||f==='grammar')GRAMMAR.forEach(function(t){if(has(t.ar+' '+t.en+' '+t.intro+' '+t.bullets.join(' ')))out.push({kind:'قاعدة · U'+t.unit,title:t.ar,sub:t.en,act:'topic-go',id:t.id});});
+  if(f==='all'||f==='vocab')UNITS.forEach(function(u){u.vocab.forEach(function(w){if(has(w.w+' '+w.m+' '+w.cat))out.push({kind:'مفردة · U'+u.n,title:w.w,sub:w.m+' ('+w.cat+')',act:'unit-open',n:u.n,tab:'vocab'});});});
+  if(f==='all'||f==='exercises')EXERCISES.forEach(function(e){if(has(e.q+' '+e.hint+' '+e.topic+' '+e.source))out.push({kind:'تمرين · U'+e.unit,title:e.q,sub:e.topic+' · '+e.source,act:'unit-open',n:e.unit,tab:'exercises'});});
+  if(f==='all'||f==='literature')LIT_WORKS.forEach(function(w){if(has(w.ar+' '+w.en+' '+w.authorAr+' '+w.authorEn+' '+w.sections.map(function(s){return s.title+s.text;}).join(' ')+' '+w.characters.map(function(c){return c.name+c.facts.join(' ');}).join(' ')))out.push({kind:'أدب',title:w.ar+' — '+w.en,sub:w.authorAr+' · '+w.authorEn,act:'lit-go2',id:w.id});});
+  return out.slice(0,80);
+}
+function resultsHtml(list){
+  if(!S.query.trim())return '<div class="empty">🔍 اكتب كلمة للبحث في الوحدات والقواعد والمفردات والتمارين والأدب.<br>البحث يتجاهل الهمزات والتشكيل والفرق بين (ة / ه) و(ى / ي).</div>';
+  if(!list.length)return '<div class="empty">لا توجد نتائج مطابقة لـ «'+esc(S.query)+'». جرّب كلمة أخرى.</div>';
+  return list.map(function(r){
+    const data=r.act==='unit-open'?'data-n="'+r.n+'" data-tab="'+(r.tab||'vocab')+'"':(r.act==='topic-go'?'data-id="'+r.id+'"':'data-id="'+r.id+'"');
+    return '<button type="button" class="result" data-act="'+r.act+'" '+data+'><span class="chip cat">'+esc(r.kind)+'</span><div class="rt" style="margin-top:.35rem">'+esc(r.title)+'</div><div class="rs">'+esc(r.sub)+'</div></button>';
+  }).join('');
+}
+function viewSearch(){
+  const filters=[['all','الكل'],['units','الوحدات'],['grammar','القواعد'],['vocab','المفردات'],['exercises','التمارين'],['literature','الأدب']];
+  let h='<div class="section-h"><h2>🔍 بحث شامل</h2></div>'
+    +'<div class="searchbar"><input id="searchInput" type="search" dir="auto" placeholder="ابحث عن قاعدة، كلمة، تمرين، مؤلف…" value="'+esc(S.query)+'"></div>'
+    +'<div class="fchips">'+filters.map(function(f){return '<button type="button" class="fchip'+(S.searchFilter===f[0]?' on':'')+'" data-act="search-filter" data-f="'+f[0]+'">'+f[1]+'</button>';}).join('')+'</div>'
+    +'<div id="searchResults">'+resultsHtml(searchResults())+'</div>';
+  return h;
+}
+function afterAlg(el){
+  // تحديث درجة الاختبار عند اكتمال كل الأسئلة
+}
+document.addEventListener('click',function(ev){
+  const sp=ev.target.closest('[data-act="speak"]');
+  if(sp){ev.stopPropagation();speak(sp.getAttribute('data-t')||'');return;}
+  const el=ev.target.closest('[data-act]');if(!el)return;
+  const act=el.getAttribute('data-act');
+  if(act==='nav'){const v=el.getAttribute('data-v');if(v==='unit'){go('unit');}else go(v);}
+  else if(act==='unit-open'){goUnit(parseInt(el.getAttribute('data-n'),10),el.getAttribute('data-tab')||'vocab');}
+  else if(act==='unit-pill'){S.unit=parseInt(el.getAttribute('data-n'),10);S.quizRun++;render();}
+  else if(act==='unit-tab'){S.unitTab=el.getAttribute('data-t');render();}
+  else if(act==='lit-go'){goLit(el.getAttribute('data-id'),'author');}
+  else if(act==='lit-go2'){goLit(el.getAttribute('data-id'),'author');}
+  else if(act==='lit-work'){S.lit=el.getAttribute('data-id');S.quizRun++;render();}
+  else if(act==='lit-tab'){S.litTab=el.getAttribute('data-t');render();}
+  else if(act==='topic-go'){S.pendingTopic=el.getAttribute('data-id');S.openAcc[el.getAttribute('data-id')]=true;go('grammar');}
+  else if(act==='vocab-toggle'){const k=el.getAttribute('data-k');store.known[k]=!store.known[k];if(!store.known[k])delete store.known[k];saveStore();el.classList.toggle('known',!!store.known[k]);const tk=el.querySelector('.tick');if(tk)tk.textContent=store.known[k]?'✓ معروفة':'';}
+  else if(act==='acc-toggle'){const id=el.getAttribute('data-id');S.openAcc[id]=!S.openAcc[id];el.closest('.acc').classList.toggle('open',!!S.openAcc[id]);}
+  else if(act==='done-toggle'){const id=el.getAttribute('data-id');store.done[id]=!store.done[id];if(!store.done[id])delete store.done[id];saveStore();el.classList.toggle('on',!!store.done[id]);el.textContent=store.done[id]?'✓ منجز':'إنجاز';}
+  else if(act==='show-answer'){const card=el.closest('.excard');if(card)card.classList.toggle('showans');}
+  else if(act==='ab-show'){const card=el.closest('.abcard');if(card)card.classList.toggle('showans');}
+  else if(act==='choice'){const exId=el.getAttribute('data-ex');const ex=EXERCISES.find(function(x){return x.id===exId;});if(!ex||ex.correct==null)return;const i=parseInt(el.getAttribute('data-i'),10);const card=el.closest('.excard');card.querySelectorAll('.choice').forEach(function(b){b.classList.remove('picked-ok','picked-bad');});el.classList.add(i===ex.correct?'picked-ok':'picked-bad');}
+  else if(act==='selftest-toggle'){S.selfTest=!S.selfTest;render();}
+  else if(act==='search-filter'){S.searchFilter=el.getAttribute('data-f');render();const inp=$('#searchInput');if(inp){inp.focus();try{inp.setSelectionRange(inp.value.length,inp.value.length);}catch(e){}}}
+  else if(act==='quiz-opt'){
+    if(el.disabled)return;
+    const wrap=el.closest('.quizrun');const qi=el.getAttribute('data-q'),oi=parseInt(el.getAttribute('data-i'),10);
+    // الإجابة الصحيحة محفوظة في DOM عبر ترتيب الأسئلة من المصدر
+    const allBtns=wrap.querySelectorAll('.qopt');let correctIdx=-1;
+    wrap.querySelectorAll('.qopt[data-q="'+qi+'"]').forEach(function(b,idx){if(b.getAttribute('data-correct')==='1')correctIdx=idx;});
+    wrap.querySelectorAll('.qopt[data-q="'+qi+'"]').forEach(function(b){b.disabled=true;if(b.getAttribute('data-correct')==='1')b.classList.add('ok');});
+    if(oi!==correctIdx)el.classList.add('bad');
+    const why=wrap.querySelectorAll('.qwhy')[parseInt(qi,10)];if(why)why.style.display='block';
+    const total=wrap.querySelectorAll('.qopt[data-q]').length?new Set(Array.from(wrap.querySelectorAll('.qopt')).map(function(b){return b.getAttribute('data-q');})).size:0;
+    const okCount=wrap.querySelectorAll('.qopt.ok').length;
+    const answered=new Set(Array.from(wrap.querySelectorAll('.qopt:disabled')).map(function(b){return b.getAttribute('data-q');})).size;
+    if(total&&answered>=total){
+      const box=wrap.querySelector('.scorebox');box.style.display='block';
+      box.querySelector('.big').textContent=okCount+'/'+total;
+      box.querySelector('.scoremsg').textContent=okCount===total?'ممتاز! إجابة كاملة 🎉':(okCount>=total/2?'أحسنت! واصل التدريب 💪':'لا بأس — راجع القاعدة ثم أعد المحاولة 📚');
+      const bk=wrap.getAttribute('data-best');if(okCount>(store.quizBest[bk]||-1)){store.quizBest[bk]=okCount;saveStore();}
+      box.scrollIntoView({behavior:'smooth',block:'center'});
+    }
+  }
+  else if(act==='quiz-retry'){S.quizRun++;render();}
+});
+document.addEventListener('input',function(ev){
+  if(ev.target&&ev.target.id==='searchInput'){S.query=ev.target.value;const box=$('#searchResults');if(box)box.innerHTML=resultsHtml(searchResults());}
+});
+$('#btnSearchTop').addEventListener('click',function(){go('search');setTimeout(function(){const i=$('#searchInput');if(i)i.focus();},50);});
+$('#btnBig').addEventListener('click',function(){store.big=!store.big;saveStore();document.documentElement.classList.toggle('big',!!store.big);this.classList.toggle('on',!!store.big);});
+$('#btnNight').addEventListener('click',function(){store.night=!store.night;saveStore();document.documentElement.classList.toggle('night',!!store.night);this.classList.toggle('on',!!store.night);this.textContent=store.night?'☀️':'🌙';});
+window.appBack=function(){if(S.view!=='home'){go('home');return true;}return false;};
+function brandQuizAnswers(){
+  document.querySelectorAll('.quizrun').forEach(function(wrap){
+    // تُوسم الإجابات الصحيحة من بيانات الاختبار الحالية دون عرضها للمستخدم
+    let items=null;
+    if(S.view==='unit'&&S.unitTab==='quiz')items=unitQuizItems(UNITS[S.unit-1]);
+    else if(S.view==='literature'&&S.litTab==='quiz'){const w=LIT_WORKS.find(function(x){return x.id===S.lit;});if(w)items=w.quiz;}
+    if(!items)return;
+    wrap.querySelectorAll('.qopt').forEach(function(b){
+      const qi=parseInt(b.getAttribute('data-q'),10),oi=parseInt(b.getAttribute('data-i'),10);
+      if(items[qi]&&items[qi].answer===oi)b.setAttribute('data-correct','1');
+    });
+  });
+}
+const _render=render;
+render=function(){_render();brandQuizAnswers();};
+if(store.big){document.documentElement.classList.add('big');$('#btnBig').classList.add('on');}
+if(store.night){document.documentElement.classList.add('night');$('#btnNight').classList.add('on');$('#btnNight').textContent='☀️';}
+// فتح أول موضوع تلقائياً في عرض القواعد الشامل
+S.openAcc[GRAMMAR[0].id]=true;
+render();
+</script>
+</body>
+</html>
