@@ -10,8 +10,11 @@
 
 - **صفحة الإصدارات:** https://github.com/meforsites-sys/english-6th-preview/releases
 - **أحدث إصدار:** https://github.com/meforsites-sys/english-6th-preview/releases/tag/v1.0.0
+- **رابط التحميل المباشر لـAPK:** https://github.com/meforsites-sys/english-6th-preview/releases/download/v1.0.0/English6th_Preview_v1.0.0.apk
 
-حمّل ملف `English6th_Preview_v1.0.0.apk` ثم فعّل «التثبيت من مصادر غير معروفة» وافتحه للتثبيت.
+حمّل ملف `English6th_Preview_v1.0.0.apk` (558,676 بايت) ثم فعّل «التثبيت من مصادر غير معروفة» وافتحه للتثبيت.
+
+- بصمة SHA-256 للملف: `d62378fb39ba82844780b8027a781d3ef5f84ff3d53c8caff4918c28174fc773`
 
 - اسم الحزمة: `com.alshallah.english6preview`
 - الإصدار: 1.0.0 (versionCode 1)
