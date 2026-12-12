@@ -21,8 +21,29 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Build signed APK
+      - name: Decode fixed signing keystore from secrets
+        env:
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$RELEASE_KEYSTORE_BASE64" ]; then
+            echo "RELEASE_KEYSTORE_BASE64 secret is missing — refusing to build with an ephemeral key"
+            exit 1
+          fi
+          printf '%s' "$RELEASE_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release-preview.jks"
+          chmod 600 "$RUNNER_TEMP/release-preview.jks"
+
+      - name: Build signed APK (fixed signature)
+        env:
+          E6PREVIEW_KEYSTORE: ${{ runner.temp }}/release-preview.jks
+          E6PREVIEW_KS_PASS: ${{ secrets.RELEASE_STORE_PASSWORD }}
+          E6PREVIEW_KS_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
         run: python3 tools/build_apk.py
+
+      - name: Verify APK signature certificate
+        run: |
+          APKSIGNER=$(find "$ANDROID_SDK_ROOT/build-tools" -name apksigner -type f 2>/dev/null | sort -V | tail -1)
+          if [ -z "$APKSIGNER" ]; then APKSIGNER=$(command -v apksigner); fi
+          "$APKSIGNER" verify --print-certs dist/*.apk
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4

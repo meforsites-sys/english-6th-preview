@@ -7,10 +7,16 @@ aapt2 -> javac -> d8 -> zipalign -> apksigner.
 Usage:
     E6PREVIEW_KS_PASS=... python3 tools/build_apk.py
 
-Signing key:
-  - If release-preview.jks exists in the repo root it is used (never committed).
-  - Otherwise a fresh ephemeral keystore is generated in the temp dir
-    (useful for CI); its password comes from E6PREVIEW_KS_PASS (default: ci-only password).
+Signing key (FIXED, never ephemeral):
+  Resolution order:
+  1. E6PREVIEW_KEYSTORE env (path decoded from GitHub secret in CI).
+  2. release-preview.jks in the repo root (never committed).
+  3. ../english-6th-preview-signing/release-preview.jks next to the repo
+     (local private copy, outside git).
+  Password comes from E6PREVIEW_KS_PASS, else ../english-6th-preview-signing/store_password.txt,
+  else .keystore-pass in the repo root. Alias from E6PREVIEW_KS_ALIAS (default: e2027).
+  If no fixed keystore is found the build FAILS instead of generating an ephemeral key,
+  so every release keeps the same signature and updates install over the previous version.
 """
 import io, os, re, sys, glob, shutil, subprocess, zipfile, tempfile
 
@@ -24,15 +30,37 @@ FONTS_DIR = os.path.join(ROOT, 'assets', 'fonts')
 DIST = os.path.join(ROOT, 'dist')
 TMP = os.path.join(tempfile.gettempdir(), 'e6previewbuild')
 KEYSTORE = os.path.join(ROOT, 'release-preview.jks')
+SIGNING_DIR = os.path.normpath(os.path.join(ROOT, '..', 'english-6th-preview-signing'))
+SIGNING_LOCAL = os.path.join(SIGNING_DIR, 'release-preview.jks')
 
 PKG_JAVA = os.path.join(AND, 'java', 'com', 'alshallah', 'english6preview', 'MainActivity.java')
 MIN_SDK = 24
 TARGET_SDK = 34
-VERSION_CODE = 3
-VERSION_NAME = '1.2.0'
-OUT_NAME = 'English6th_Preview_v1.2.0.apk'
-KS_PASS = os.environ.get('E6PREVIEW_KS_PASS', '') or 'preview-ci-only'
-KS_ALIAS = os.environ.get('E6PREVIEW_KS_ALIAS', 'preview6')
+VERSION_CODE = 4
+VERSION_NAME = '1.2.1'
+OUT_NAME = 'English6th_Preview_v1.2.1.apk'
+KS_ALIAS = os.environ.get('E6PREVIEW_KS_ALIAS', 'e2027')
+
+def resolve_signing():
+    ks = os.environ.get('E6PREVIEW_KEYSTORE', '') or None
+    if not ks:
+        if os.path.isfile(KEYSTORE):
+            ks = KEYSTORE
+        elif os.path.isfile(SIGNING_LOCAL):
+            ks = SIGNING_LOCAL
+    if not ks or not os.path.isfile(ks):
+        die('fixed signing keystore not found — refusing to build with an ephemeral key. '
+            'Set E6PREVIEW_KEYSTORE, or place the fixed key at release-preview.jks / '
+            '../english-6th-preview-signing/release-preview.jks')
+    pw = os.environ.get('E6PREVIEW_KS_PASS', '')
+    if not pw:
+        for cand in (os.path.join(SIGNING_DIR, 'store_password.txt'), os.path.join(ROOT, '.keystore-pass')):
+            if os.path.isfile(cand):
+                pw = io.open(cand, encoding='utf-8').read().strip()
+                break
+    if not pw:
+        die('signing password not found (E6PREVIEW_KS_PASS / ../english-6th-preview-signing/store_password.txt)')
+    return ks, pw
 
 SDK_CANDIDATES = [
     os.environ.get('ANDROID_HOME'),
@@ -92,13 +120,6 @@ def run(cmd, cwd=None):
         print(out)
         die('failed: ' + ' '.join(str(c) for c in cmd))
     return out
-
-def ensure_ephemeral_keystore(keytool, dest):
-    print('keystore: generating ephemeral signing key')
-    run([keytool, '-genkeypair', '-v', '-keystore', dest,
-         '-alias', KS_ALIAS, '-keyalg', 'RSA', '-keysize', '2048',
-         '-validity', '10000', '-storepass', KS_PASS, '-keypass', KS_PASS,
-         '-dname', 'CN=English 6th Preview, O=meforsites-sys, C=IQ'])
 
 def main():
     if not os.path.isfile(WEB_INDEX):
@@ -185,13 +206,9 @@ def main():
     run([zipalign, '-p', '-f', '4', unsigned, aligned])
     print('[5/6] packaged + aligned')
 
-    # 7) sign (existing local keystore if present, else ephemeral CI key)
-    if os.path.isfile(KEYSTORE):
-        ks_used = KEYSTORE
-        print('keystore: using local release-preview.jks')
-    else:
-        ks_used = os.path.join(TMP, 'ephemeral.jks')
-        ensure_ephemeral_keystore(keytool, ks_used)
+    # 7) sign with the FIXED keystore only (never ephemeral)
+    ks_used, KS_PASS = resolve_signing()
+    print('keystore: using fixed signing key:', os.path.basename(ks_used))
     signed = os.path.join(TMP, 'app-signed.apk')
     run([java_exe, '-jar', apksigner_jar, 'sign',
          '--ks', ks_used, '--ks-pass', 'pass:' + KS_PASS, '--key-pass', 'pass:' + KS_PASS,
@@ -209,6 +226,9 @@ def main():
     shutil.copyfile(signed, final_apk)
 
     badging = run([aapt2, 'dump', 'badging', final_apk])
+    pkg_line = next((l for l in badging.splitlines() if l.startswith('package:')), '')
+    if ("versionCode='%s'" % VERSION_CODE) not in pkg_line or ("versionName='%s'" % VERSION_NAME) not in pkg_line:
+        die('APK version mismatch (check AndroidManifest.xml vs VERSION_CODE/VERSION_NAME): ' + pkg_line)
     for line in badging.splitlines():
         if line.startswith('package:') or line.startswith('application-label') or line.startswith('sdkVersion'):
             print('      ', line.strip())

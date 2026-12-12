@@ -10,3 +10,7 @@ dist/
 
 __pycache__/
 *.pyc
+.keystore-pass
+store_password.txt
+*password*.txt
+key.properties
