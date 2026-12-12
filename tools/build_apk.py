@@ -28,9 +28,9 @@ KEYSTORE = os.path.join(ROOT, 'release-preview.jks')
 PKG_JAVA = os.path.join(AND, 'java', 'com', 'alshallah', 'english6preview', 'MainActivity.java')
 MIN_SDK = 24
 TARGET_SDK = 34
-VERSION_CODE = 2
-VERSION_NAME = '1.1.0'
-OUT_NAME = 'English6th_Preview_v1.1.0.apk'
+VERSION_CODE = 3
+VERSION_NAME = '1.2.0'
+OUT_NAME = 'English6th_Preview_v1.2.0.apk'
 KS_PASS = os.environ.get('E6PREVIEW_KS_PASS', '') or 'preview-ci-only'
 KS_ALIAS = os.environ.get('E6PREVIEW_KS_ALIAS', 'preview6')
 

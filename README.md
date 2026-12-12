@@ -9,13 +9,13 @@
 من صفحة الإصدارات في هذا المستودع:
 
 - **صفحة الإصدارات:** https://github.com/meforsites-sys/english-6th-preview/releases
-- **أحدث إصدار:** https://github.com/meforsites-sys/english-6th-preview/releases/tag/v1.1.0
-- **رابط التحميل المباشر لـAPK:** https://github.com/meforsites-sys/english-6th-preview/releases/download/v1.1.0/English6th_Preview_v1.1.0.apk
+- **أحدث إصدار:** https://github.com/meforsites-sys/english-6th-preview/releases/tag/v1.2.0
+- **رابط التحميل المباشر لـAPK:** https://github.com/meforsites-sys/english-6th-preview/releases/download/v1.2.0/English6th_Preview_v1.2.0.apk
 
-حمّل ملف `English6th_Preview_v1.1.0.apk` ثم فعّل «التثبيت من مصادر غير معروفة» وافتحه للتثبيت.
+حمّل ملف `English6th_Preview_v1.2.0.apk` ثم فعّل «التثبيت من مصادر غير معروفة» وافتحه للتثبيت.
 
 - اسم الحزمة: `com.alshallah.english6preview`
-- الإصدار: 1.1.0 (versionCode 2)
+- الإصدار: 1.2.0 (versionCode 3)
 - يدعم: Android 7.0 فأعلى (API 24)، الهدف API 34
 - دون إنترنت ودون أي صلاحيات
 
@@ -77,7 +77,7 @@
 ├── index.html                 # نسخة مطابقة يستخدمها غلاف أندرويد ومعاينة الويب
 ├── assets/fonts/              # خطا Amiri وLato بصيغة woff2 مصغّرة (عربي + لاتيني)
 ├── android/                   # مشروع أندرويد: غلاف WebView يعرض index.html دون إنترنت
-│   ├── AndroidManifest.xml    # الحزمة com.alshallah.english6preview — الإصدار 1.1.0
+│   ├── AndroidManifest.xml    # الحزمة com.alshallah.english6preview — الإصدار 1.2.0
 │   └── java/com/alshallah/english6preview/MainActivity.java  # WebView + جسر نطق AndroidTTS
 ├── tools/build_apk.py         # بناء APK موقّع دون Gradle (aapt2 → javac → d8 → zipalign → apksigner)
 └── .github/workflows/build-apk.yml  # عند دفع وسم v* يبني APK وينشره في Releases
@@ -89,12 +89,12 @@
 
 ```bash
 python3 tools/build_apk.py
-# الناتج: dist/English6th_Preview_v1.1.0.apk
+# الناتج: dist/English6th_Preview_v1.2.0.apk
 ```
 
 التوقيع: إن وُجد ملف `release-preview.jks` في جذر المستودع استُخدم للتوقيع (لا يُرفع أبداً إلى GitHub — موجود في `.gitignore`)، وإلا يُنشأ مفتاح مؤقت داخل مجلد البناء (مفيد في CI). كلمة مرور المفتاح المؤقت تُقرأ من متغير البيئة `E6PREVIEW_KS_PASS`.
 
-في GitHub Actions: أي وسم جديد بصيغة `v*` (مثل `v1.1.0`) يشغّل سير العمل تلقائياً فيبني الـAPK وينشره في صفحة Releases باسم الإصدار مع ملاحظات بالعربية، كنمط مستودع `gpt-paid`.
+في GitHub Actions: أي وسم جديد بصيغة `v*` (مثل `v1.2.0`) يشغّل سير العمل تلقائياً فيبني الـAPK وينشره في صفحة Releases باسم الإصدار مع ملاحظات بالعربية، كنمط مستودع `gpt-paid`.
 
 ## معاينة الويب
 
@@ -108,3 +108,10 @@ python3 tools/build_apk.py
 ---
 إعداد: علي معز الشالله — مدرّس اللغة الإنجليزية للصف السادس الإعدادي، منهج 2027.
 
+## ملاحظات مستفادة من التطبيق الأصلي
+
+في الإصدار 1.2.0 أُضيفت إلى هذا التطبيق ملاحظات مستفادة من التطبيق الأصلي في مستودع `gpt-paid`، مع الحفاظ التام على تصميم هذا التطبيق كما هو:
+
+- **ملاحظات محتوى داخل القواعد:** أُضيفت الملاحظات الوزارية الناقصة إلى موضوعات القواعد المشابهة بنفس صندوق «ملاحظة وزارية مهمة» القائم، دون تكرار أي ملاحظة موجودة أصلاً ودون تغيير أي شرح قائم. شملت: الماضي البسيط والمستمر، الصفات -ed/-ing والظروف -fully، البوادئ، المعدود وغير المعدود، وused to، والأسلوب السببي، والتوقعات بـ should، والطلب المؤدب والعرض والاقتراح، والإلزام must/have to، والشرطيات الثلاث، والندم wish، وضمائر الوصل، والكلام المنقول.
+- **ملاحظات سلوك وتنقل مطبقة:** زر نطق إنجليزي (🔊) للمفردات والأمثلة والأسئلة والاختبارات ونص المؤلف وتمارين AB؛ زر واحد في الأعلى لإخفاء كل معاني المفردات وإظهارها؛ فتح أي بطاقة قاعدة أو عمل أدبي يخفي البطاقات ويظهر محتواها فقط مع زر عودة؛ زر إظهار/إخفاء كل حلول التمارين في الأعلى؛ وبحث أعمق يشمل الشروح والأمثلة والإجابات ونصوص الأدب.
+- بقيت المادة بعدّاداتها نفسها (1423 تمريناً، 35 موضوع قواعد، 171 مفردة) وآليات التقدم المحفوظ والوضع الليلي وتكبير الخط دون أي تغيير.
